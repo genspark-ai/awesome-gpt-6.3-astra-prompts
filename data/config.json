@@ -1,0 +1,33 @@
+{
+ "org": "genspark-ai",
+ "repo": "awesome-gpt-6.3-astra-prompts",
+ "model": "GPT-6.3 Astra",
+ "hero": "assets/hero.png",
+ "link_base": "https://www.genspark.ai/tools/gpt-6-3-astra-prompts",
+ "about": {
+  "en": [
+   "OpenAI's newest reasoning model, released December 11, 2026.",
+   "It writes code, not pixels: every game, 3D scene and \"video\" here was rendered by code the model wrote.",
+   "Persistent mode lets it keep working on one request for hours.",
+   "Run these prompts in Genspark Media Studio, where GPT-6.3 Astra directs the whole production."
+  ],
+  "zh": [
+   "OpenAI 最新的推理模型，2026 年 12 月 11 日发布。",
+   "它写的是代码，不直接出图：这里的游戏、3D 场景和「视频」，都是它写的代码渲染出来的。",
+   "持续模式下，它可以就一个需求连续工作几个小时。",
+   "在 Genspark Media Studio 里运行这些提示词，由 GPT-6.3 Astra 统筹整条制作。"
+  ],
+  "ja": [
+   "OpenAI の最新推論モデル。2026 年 12 月 11 日リリース。",
+   "画像ではなくコードを書くモデルです。ここにあるゲーム、3D シーン、「動画」は、すべてモデルが書いたコードで描画されています。",
+   "持続モードでは、ひとつの依頼に何時間も取り組めます。",
+   "Genspark Media Studio でこれらのプロンプトを実行すると、GPT-6.3 Astra が制作全体を指揮します。"
+  ],
+  "ko": [
+   "OpenAI의 최신 추론 모델, 2026년 12월 11일 출시.",
+   "이미지가 아니라 코드를 씁니다. 여기 있는 게임, 3D 장면, '영상'은 모두 모델이 쓴 코드로 렌더링되었습니다.",
+   "지속 모드에서는 하나의 요청을 몇 시간씩 이어서 작업합니다.",
+   "Genspark Media Studio에서 이 프롬프트를 실행하면 GPT-6.3 Astra가 전체 제작을 지휘합니다."
+  ]
+ }
+}

@@ -1,0 +1,1505 @@
+<p align="center">
+  <a href="https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery"><img src="../../assets/hero.png" alt="Awesome GPT-6.3 Astra Prompts" width="100%"></a>
+</p>
+
+<h1 align="center">Awesome GPT-6.3 Astra Prompts</h1>
+
+<p align="center"><b>可直接复制的 GPT-6.3 Astra 提示词，每条都附效果，点一下就在 Genspark 里打开。</b></p>
+
+<p align="center">
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
+  <img src="https://img.shields.io/badge/prompts-69-orange" alt="Prompts">
+  <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
+  <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
+</p>
+
+<p align="center">
+  <a href="../../README.md">English</a> · <b>简体中文</b> · <a href="../../docs/i18n/README.ja.md">日本語</a> · <a href="../../docs/i18n/README.ko.md">한국어</a>
+</p>
+
+<p align="center">
+  <a href="https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery">图库</a> · <a href="#精选">精选</a> · <a href="#全部提示词">全部提示词</a> · <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new?template=submit-prompt.yml">提交提示词</a> · <a href="../../CONTRIBUTING.md">参与贡献</a>
+</p>
+
+> 所有提示词都注明原作者并附原帖链接。标有 **Genspark 实测** 的片子，是我们用同一条提示词自己生成的。如果你是内容所有者并希望删除，请[提交 issue](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new)，我们会尽快处理。
+
+## README 与 Genspark 对比
+
+**[在 Genspark 打开完整图库 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery)**
+
+| | GitHub README | Genspark |
+|---|---|---|
+| 浏览 | 线性列表 | 可筛选的图库 |
+| 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
+| 修改 / 二创 | - | 改一句话重新生成 |
+| 全部提示词 | 精选 120 条 | 全部 69+ 条 |
+
+## GPT-6.3 Astra 是什么？
+
+- OpenAI 最新的推理模型，2026 年 12 月 11 日发布。
+- 它写的是代码，不直接出图：这里的游戏、3D 场景和「视频」，都是它写的代码渲染出来的。
+- 持续模式下，它可以就一个需求连续工作几个小时。
+- 在 Genspark Media Studio 里运行这些提示词，由 GPT-6.3 Astra 统筹整条制作。
+
+## 统计
+
+| | |
+|---|---|
+| 本仓库提示词数 | **69** |
+| Genspark 实测 | **0** |
+| 最近更新 | 2026-12-16 06:49 UTC |
+
+## 精选
+
+### No. 1: Blacktide: pirate-ship cannon battle in 20 minutes
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-003.mp4"><img src="../../assets/posters/astra-003.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-003.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-003&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-003) · [打开在线演示](https://blacktide.ododo1981.chatgpt.site)
+
+#### 提示词
+```text
+海賊船で大砲で撃ち合うゲーム作って
+```
+
+**好在哪:** Ultra-short one-line Japanese prompt -> playable Three.js naval battle in 20 min, no Blender. Best 'tiny prompt, big artifact' example. Views: 739,945 (fxtwitter, 2026-12-12).
+
+**作者:** [@akakuma0219](https://x.com/akakuma0219) | **原帖:** [原帖](https://x.com/akakuma0219/status/2131561938668945746)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-003&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-003)**
+
+---
+
+### No. 2: FPS game + MP4 trailer in 18 minutes
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-008.mp4"><img src="../../assets/posters/astra-008.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-008.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-008&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-008)
+
+#### 提示词
+```text
+MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4
+```
+
+**好在哪:** One-line verbatim prompt producing both a game and its own trailer video -- shows game+video chaining. Views: 143,463 (fxtwitter, 2026-12-12).
+
+**作者:** [@RezAIT00](https://x.com/RezAIT00) | **原帖:** [原帖](https://x.com/RezAIT00/status/2131490871396663501)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-008&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-008)**
+
+---
+
+### No. 3: Neon-city wingsuit game (Astra vs Fable 5.2, same prompt)
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-013.mp4"><img src="../../assets/posters/astra-013.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-013.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-013&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-013)
+
+#### 提示词
+```text
+make an extremely impressive 3D wingsuit game, flying through a neon city at night. go all out.
+```
+
+**好在哪:** Verbatim prompt + side-by-side comparison; reusable benchmark prompt. Views: 695 (fxtwitter, 2026-12-12).
+
+**作者:** [@axndy__](https://x.com/axndy__) | **原帖:** [原帖](https://x.com/axndy__/status/2131549502469439868)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-013&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-013)**
+
+---
+
+### No. 4: Paris Metro 1:1 browser simulation on live data (Persistent)
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-014.mp4"><img src="../../assets/posters/astra-014.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-014.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-014&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-014) · [打开在线演示](https://metro-paris-simulator.openai.chatgpt.site/)
+
+#### 提示词
+```text
+I want a 1:1 simulation of the Paris Métro, playable in the browser. All 16 lines, the real tracks and stations, and the right trains for each line. Connect it to live traffic data. Give me a nice map and a HUD so I can follow traffic in real time, pick any train and hop on as a passenger or drive it myself. It has to look really, really good. Photorealistic trains inside and out, stations and tunnels, with proper materials, textures and dynamic lighting. And it should sound like the Métro, too.
+```
+
+**好在哪:** Live-data sim you can ride or drive, hosted on an OpenAI subdomain. Prompt text per BeatAPI record (marked verbatim there); tweet itself only says 'almost one shot with a persistent run'. Views: 91,900 (fxtwitter, 2026-12-12).
+
+**作者:** [@Dimillian](https://x.com/Dimillian) | **原帖:** [原帖](https://x.com/Dimillian/status/2131480908460957867)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-014&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-014)**
+
+---
+
+### No. 5: Sutro Baths reconstructed in Blender, 60s 4K fly-through
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-018.mp4"><img src="../../assets/posters/astra-018.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-018.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-018&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-018)
+
+#### 提示词
+```text
+[ABRIDGED] I want you to create, design, and render Sutro Baths in San Francisco before it was demolished as a photorealistic scene in Blender. You should collect as many photos of Sutro Baths as possible before it was demolished. [...] Render a 60 second 4k fly through of the scene. Make it look photorealistic. [...] (follow-up) use subagents and pass them parts of the video and ask them to determine if it is real or fake [...] do not stop until you pass the subagents test.
+```
+
+**好在哪:** Most-cited 3D case (1.8M views). Model researched historic plans/photos; follow-up prompt uses subagents as realism judges. OpenAI staff. Prompt abridged here from BeatAPI's verbatim record (posted in author's follow-up tweet). Views: 1,815,536 (fxtwitter, 2026-12-12).
+
+**作者:** [@sharifshameem](https://x.com/sharifshameem) | **原帖:** [原帖](https://x.com/sharifshameem/status/2131470229683548483)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-018&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-018)**
+
+---
+
+### No. 6: Wandering Earth 2 space elevator, one continuous 4K shot
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-020.mp4"><img src="../../assets/posters/astra-020.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-020.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-020&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-020)
+
+#### 提示词
+```text
+使用Blender，以照片级真实的质量复刻《流浪地球2》中的太空电梯，制作一段60秒的4K电影级连续镜头，从地面基地出发，跟随太空电梯高速上升，穿过云层与大气层，最终抵达太空并俯瞰整个地球。深入研究电影设定和真实航天工程资料，充分利用子Agent持续优化机械结构、环境细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级科幻电影的视觉水准。
+```
+
+**好在哪:** Ground-to-orbit single take; prompt pattern = research + subagent refinement + explicit quality bar. Prompt from BeatAPI verbatim record. Views: 271,707 (fxtwitter, 2026-12-12).
+
+**作者:** [@Khazix0918](https://x.com/Khazix0918) | **原帖:** [原帖](https://x.com/Khazix0918/status/2131536108823662964)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-020&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-020)**
+
+---
+
+### No. 7: 200 gummy bears melt into one giant bear (vs Fable 5.2)
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-021.mp4"><img src="../../assets/posters/astra-021.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-021.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-021&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-021)
+
+#### 提示词
+```text
+melt 200 gummy bears into one giant bear and bring it to life
+```
+
+**好在哪:** Ten-word prompt, physics + character; viral comparison (431K views). Views: 431,398 (fxtwitter, 2026-12-12).
+
+**作者:** [@0xRhinoX](https://x.com/0xRhinoX) | **原帖:** [原帖](https://x.com/0xRhinoX/status/2131500967778553909)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-021&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-021)**
+
+---
+
+### No. 8: Sunset forest drive rendered by a from-scratch GPU renderer (Persistent, 6h)
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-028.mp4"><img src="../../assets/posters/astra-028.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-028.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-028&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-028)
+
+#### 提示词
+```text
+Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.
+```
+
+**好在哪:** OpenAI DevRel; canonical Persistent-mode prompt: explicit time budget + 'build your own renderer'. Views: 72,827 (fxtwitter, 2026-12-12).
+
+**作者:** [@dkundel](https://x.com/dkundel) | **原帖:** [原帖](https://x.com/dkundel/status/2131537806073684464)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-028&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-028)**
+
+---
+
+### No. 9: Red supercar driving home on Christmas night (Three.js, vs Opus 5.6)
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-032.mp4"><img src="../../assets/posters/astra-032.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-032.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-032&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-032)
+
+#### 提示词
+```text
+a red supercar driving home on christmas night. three.js, 20 seconds
+```
+
+**好在哪:** Short reusable benchmark prompt template '<scene>. three.js, N seconds'. 398K views. Posted Dec 9 during gray test (pre-launch). Views: 398,467 (fxtwitter, 2026-12-12).
+
+**作者:** [@0chob](https://x.com/0chob) | **原帖:** [原帖](https://x.com/0chob/status/2130723847787712981)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-032&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-032)**
+
+---
+
+### No. 10: Storm-at-sea sailing ship: single-HTML cinematic code animation
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-033.mp4"><img src="../../assets/posters/astra-033.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-033.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-033&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-033)
+
+#### 提示词
+```text
+単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。外部ライブラリ・外部ファイルは使わず、ブラウザで開いてすぐ再生が始まること。
+
+題材：『夜の嵐の海を進む帆船』
+- 0〜10秒： 真っ暗な嵐の海。稲妻が一瞬だけ帆船を照らす。雨と波しぶきのパーティクル
+- 10〜25秒： 嵐が強まり、巨大な波に船が翻弄される。カメラが船に寄っていく
+- 25〜40秒： 雲が割れ、朝日が差す。海が金色に輝き、船は穏やかな海へ。空には鳥
+- 40〜50秒： 引きのカメラで全体像。光の粒が舞って、静かに終わる
+
+Canvas か WebGL で、反射・グロー・奥行きのあるパーティクル・カメラワークまで作り込むこと。60fps を目標にすること。長さは約50秒、ループさせずに終わること。
+```
+
+**好在哪:** Best structured prompt in the set: timestamped storyboard beats + tech constraints (single file, no libs, 60fps, no loop). Views: 3,542 (fxtwitter, 2026-12-12).
+
+**作者:** [@nayuengin](https://x.com/nayuengin) | **原帖:** [原帖](https://x.com/nayuengin/status/2131482349670166902)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-033&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-033)**
+
+---
+
+### No. 11: Coolest visual in a single HTML file under 100 KB
+
+![svg-creative](https://img.shields.io/badge/-svg--creative-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-034.mp4"><img src="../../assets/posters/astra-034.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-034.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-034&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-034)
+
+#### 提示词
+```text
+Without any skills/imagegen/referencing old chats, create the coolest visual you can create in a single HTML file <100KB
+```
+
+**好在哪:** Open-ended 'impress me' prompt with hard size constraint; Extra High effort. Views: 3,761 (fxtwitter, 2026-12-12).
+
+**作者:** [@gabrielchua](https://x.com/gabrielchua) | **原帖:** [原帖](https://x.com/gabrielchua/status/2131581548998840666)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-034&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-034)**
+
+---
+
+### No. 12: 'Make the most AI-slop video you possibly can'
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-045.mp4"><img src="../../assets/posters/astra-045.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-045.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-045&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-045)
+
+#### 提示词
+```text
+Make the most AI-slop video you possibly can
+```
+
+**好在哪:** Humorous one-liner, 654K views. How frames were made not stated. Views: 654,296 (fxtwitter, 2026-12-12).
+
+**作者:** [@MatthewBerman](https://x.com/MatthewBerman) | **原帖:** [原帖](https://x.com/MatthewBerman/status/2131483662709592168)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-045&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-045)**
+
+---
+
+### No. 13: Every frame of this F1 race was generated with code
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-053.mp4"><img src="../../assets/posters/astra-053.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-053.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-053&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-053)
+
+#### 提示词
+<details><summary>Create a 22-second photorealistic Formula 1 race video entirely through code (Blender + Python preferred).
+
+Style: Real F1 broadcast footage in heavy rain. Overcast lighting, wet track with strong reflections, dense tire spray, motion blur, volumetric rain. No stylized or cartoon ...</summary>
+
+```text
+Create a 22-second photorealistic Formula 1 race video entirely through code (Blender + Python preferred).
+
+Style: Real F1 broadcast footage in heavy rain. Overcast lighting, wet track with strong reflections, dense tire spray, motion blur, volumetric rain. No stylized or cartoon look.
+
+Cars:
+- Bright red Ferrari with modern 2026 aero and sponsors (Shell, UniCredit, CEVA, hp, AWS, Ray-Ban, Santander)
+- Orange McLaren
+- Realistic tires, wings, suspension and rain interaction
+- Yellow helmet visible in cockpit shots
+
+Camera sequence:
+1. Side tracking shots of the Ferrari at high speed
+2. Onboard cockpit view looking forward (steering wheel, helmet, raindrops)
+3. Wide shots of both cars racing side-by-side
+4. Overtaking moments with heavy spray
+5. Rear three-quarter views
+
+Environment:
+- Wet asphalt with realistic reflections
+- Yellow-red-green curbs
+- Green grass runoff, barriers, trees and hills in the background
+
+Technical:
+- Fully procedural (cars, track, rain, spray, cameras)
+- Motion blur on wheels and background
+- Realistic wet surface materials
+- Synthesized engine and rain sound
+- Output a rendered video or a complete Blender project with render script
+
+Make it look as close as possible to real rainy F1 broadcast footage.
+```
+
+</details>
+
+**好在哪:** Every frame of this F1 race was generated with code. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@lucent0x](https://x.com/lucent0x) | **原帖:** [原帖](https://x.com/lucent0x/status/2131865004224000268)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-053&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-053)**
+
+---
+
+### No. 14: A shadow player shows where to move during a padel rally
+
+![video-understanding](https://img.shields.io/badge/-video--understanding-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-061.mp4"><img src="../../assets/posters/astra-061.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-061.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-061&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-061)
+
+#### 提示词
+```text
+Analyze my Padel game and show me how I should have moved instead as a shadow
+```
+
+**好在哪:** A shadow player shows where to move during a padel rally. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@gherget](https://x.com/gherget) | **原帖:** [原帖](https://x.com/gherget/status/2131806638306734255)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-061&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-061)**
+
+---
+
+## 全部提示词
+
+### No. 15: Aftershock: multiplayer browser destruction game
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-001.mp4"><img src="../../assets/posters/astra-001.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-001.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-001&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-001) · [打开在线演示](https://www.spawn.co/@mattshumer/aftershock)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Teardown-style destructible city playable in browser by many players; author says first version one-shotted, then iterated in a loop. 3M views; r/TopologyAI repost 1,032 pts. Caveat: author is a Spawn investor, prompt/code not public. Views: 3,024,759 (fxtwitter, 2026-12-12).
+
+**作者:** [@mattshumer_](https://x.com/mattshumer_) | **原帖:** [原帖](https://x.com/mattshumer_/status/2131474253505573013)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-001&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-001)**
+
+---
+
+### No. 16: Blackrain: storm-lashed zombie city in Three.js (50 min, 9.86 MB)
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-002.mp4"><img src="../../assets/posters/astra-002.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-002.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-002&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-002) · [打开在线演示](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Author states 80 Blender-Python meshes (759K tris), 19-bone procedural zombies, real-time synthesized thunder, zero external assets, 2% of Pro quota. Strong 'zero-asset AAA look' demo. Views: 1,232,562 (fxtwitter, 2026-12-12).
+
+**作者:** [@TokenGremlin](https://x.com/TokenGremlin) | **原帖:** [原帖](https://x.com/TokenGremlin/status/2131546330287784256)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-002&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-002)**
+
+---
+
+### No. 17: Slopwater: deep-sea exploration game in the browser
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-004.mp4"><img src="../../assets/posters/astra-004.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-004.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-004&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-004) · [打开在线演示](https://games.tslop.org/slopwater/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Subnautica-like underwater world playable in browser; author says he spent hours playing. Also on HN front page. Views: 692,602 (fxtwitter, 2026-12-12).
+
+**作者:** [@theo](https://x.com/theo) | **原帖:** [原帖](https://x.com/theo/status/2131472985521607127)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-004&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-004)**
+
+---
+
+### No. 18: Linea GT: racing game built over 24h in Persistent mode
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-005.mp4"><img src="../../assets/posters/astra-005.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-005.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-005&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-005)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Author: 'built in one prompt with persistence mode over 24 hours' -- flagship example of Persistent mode on a game. Views: 548,349 (fxtwitter, 2026-12-12).
+
+**作者:** [@skirano](https://x.com/skirano) | **原帖:** [原帖](https://x.com/skirano/status/2131468244158726622)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-005&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-005)**
+
+---
+
+### No. 19: 71-minute zero-asset 3D open world in a single <15 MB HTML
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-006.mp4"><img src="../../assets/posters/astra-006.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-006.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-006&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-006)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Whole open world in one HTML file with no external assets; strong single-file artifact story. Views: 592,504 (fxtwitter, 2026-12-12).
+
+**作者:** [@TokenGremlin](https://x.com/TokenGremlin) | **原帖:** [原帖](https://x.com/TokenGremlin/status/2131553197080576035)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-006&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-006)**
+
+---
+
+### No. 20: Dark-fantasy RPG: gothic cathedral, articulated knight with dynamic cape
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-007.mp4"><img src="../../assets/posters/astra-007.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-007.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-007&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-007)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Character rigging + cloth-like cape + monumental architecture in Three.js from a descriptive prompt. Views: 421,768 (fxtwitter, 2026-12-12).
+
+**作者:** [@TokenGremlin](https://x.com/TokenGremlin) | **原帖:** [原帖](https://x.com/TokenGremlin/status/2131539183445446770)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-007&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-007)**
+
+---
+
+### No. 21: Sudestada: ultra-realistic FPS set in Buenos Aires + 4K trailer
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-009.mp4"><img src="../../assets/posters/astra-009.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-009.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-009&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-009) · [打开在线演示](https://sudestada.firt.chatgpt.site/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Short prompt ('FPS ultra realista ambientado en Buenos Aires'), 1h12m, playable plus 4K trailer; local-city setting is a good localization angle. Views: 62,263 (fxtwitter, 2026-12-12).
+
+**作者:** [@maxifirtman](https://x.com/maxifirtman) | **原帖:** [原帖](https://x.com/maxifirtman/status/2131550554119655506)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-009&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-009)**
+
+---
+
+### No. 22: Foundry Shift: 6v6 robot shooter with code-synthesized spatial audio
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-010.mp4"><img src="../../assets/posters/astra-010.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-010.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-010&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-010) · [打开在线演示](https://foundry-shift.vraserx.chatgpt.site/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Early tester; Astra built map, 6 classes, ran full matches to test perf; all audio and trailer music generated in code (CC0 textures). Views: 14,994 (fxtwitter, 2026-12-12).
+
+**作者:** [@VraserX](https://x.com/VraserX) | **原帖:** [原帖](https://x.com/VraserX/status/2131466276329455851)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-010&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-010)**
+
+---
+
+### No. 23: One-shot Minecraft clone
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-011.mp4"><img src="../../assets/posters/astra-011.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-011.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-011&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-011)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Classic benchmark task; author says all one-shot. Views: 172,970 (fxtwitter, 2026-12-12).
+
+**作者:** [@Angaisb_](https://x.com/Angaisb_) | **原帖:** [原帖](https://x.com/Angaisb_/status/2131488533055463558)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-011&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-011)**
+
+---
+
+### No. 24: One-sentence browser game in 32 minutes
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-012.mp4"><img src="../../assets/posters/astra-012.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-012.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-012&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-012) · [打开在线演示](https://ygg.lanshuagent.com)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Chinese creator: single sentence -> playable game, live link. Views: 6,529 (fxtwitter, 2026-12-12).
+
+**作者:** [@lanshu](https://x.com/lanshu) | **原帖:** [原帖](https://x.com/lanshu/status/2131520819851592024)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-012&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-012)**
+
+---
+
+### No. 25: Mossmere: procedurally evolving fantasy city with economy and quests
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-015.mp4"><img src="../../assets/posters/astra-015.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-015.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-015&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-015) · [打开在线演示](https://mossmere.netlify.app/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Ethan Mollick's early test: individuals, relationships, quests -- agent-sim as a visible artifact. Views: 61,021 (fxtwitter, 2026-12-12).
+
+**作者:** [@emollick](https://x.com/emollick) | **原帖:** [原帖](https://x.com/emollick/status/2131471744556802165)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-015&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-015)**
+
+---
+
+### No. 26: Ocean simulator with 50,000 species
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-016.mp4"><img src="../../assets/posters/astra-016.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-016.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-016&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-016)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A week of iteration; species with memory, anatomy, lifecycle; time-scaled world. Shows long-horizon build. Views: 137,292 (fxtwitter, 2026-12-12).
+
+**作者:** [@pter](https://x.com/pter) | **原帖:** [原帖](https://x.com/pter/status/2131511624758669562)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-016&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-016)**
+
+---
+
+### No. 27: Glasswork: in-home physics destruction (Rust+Wasm+WebGPU+Rapier)
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-017.mp4"><img src="../../assets/posters/astra-017.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-017.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-017&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-017) · [打开在线演示](https://play-glasswork-home.notf0208.chatgpt.site/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Material-dependent glass fracture (rubber/clay/steel balls), chain reactions; non-JS stack. Views: 857 (fxtwitter, 2026-12-12).
+
+**作者:** [@notf](https://x.com/notf) | **原帖:** [原帖](https://x.com/notf/status/2131534564342538504)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-017&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-017)**
+
+---
+
+### No. 28: Qingming Scroll as a walkable Blender world (3 hours)
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-019.mp4"><img src="../../assets/posters/astra-019.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-019.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-019&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-019)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Song-dynasty painting turned into a multi-camera 3D world; very long verbatim Chinese prompt is in BeatAPI repo (astra63-qingming-scroll-blender). Views: 754,880 (fxtwitter, 2026-12-12).
+
+**作者:** [@Khazix0918](https://x.com/Khazix0918) | **原帖:** [原帖](https://x.com/Khazix0918/status/2131535183144996911)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-019&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-019)**
+
+---
+
+### No. 29: POV walkthrough inside a TSMC 2nm fab (Blender)
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-022.mp4"><img src="../../assets/posters/astra-022.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-022.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-022&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-022)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Educational 3D POV of ASML machine operation -- 'learn by being put inside it'. Views: 101,455 (fxtwitter, 2026-12-12).
+
+**作者:** [@0interestrates](https://x.com/0interestrates) | **原帖:** [原帖](https://x.com/0interestrates/status/2131570192144908325)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-022&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-022)**
+
+---
+
+### No. 30: Kuroshio aquarium: interactive Blender + web 3D with fish feeding
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-023.mp4"><img src="../../assets/posters/astra-023.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-023.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-023&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-023) · [打开在线演示](https://kuroshio-aquarium.midori-tatsuta.workers.dev/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Blender assets exported to an interactive page where you can feed fish. Views: 5,313 (fxtwitter, 2026-12-12).
+
+**作者:** [@midori_tatsuta](https://x.com/midori_tatsuta) | **原帖:** [原帖](https://x.com/midori_tatsuta/status/2131536175278305510)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-023&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-023)**
+
+---
+
+### No. 31: ProcThreeTree: procedural vegetation generator for Three.js (131 species)
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-024.mp4"><img src="../../assets/posters/astra-024.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-024.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-024&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-024) · [打开在线演示](https://samg-coder.github.io/ProcThreeTree/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** 5.5h iterative build; open on GitHub Pages; tool rather than one-off scene. Views: 16,245 (fxtwitter, 2026-12-12).
+
+**作者:** [@SamGCoder](https://x.com/SamGCoder) | **原帖:** [原帖](https://x.com/SamGCoder/status/2131571758138605893)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-024&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-024)**
+
+---
+
+### No. 32: Cyberpunk rainy-night 3D city flythrough
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn"><img src="../../assets/posters/astra-025.jpg" width="640"></a>
+
+[打开在线演示](https://gpt-astra-6-3-cyberpunk2077.riba2534.cn)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Original buildings, traffic, flying cars, wet reflections; live link. Views: 1,927 (fxtwitter, 2026-12-12).
+
+**作者:** [@riba2534](https://x.com/riba2534) | **原帖:** [原帖](https://x.com/riba2534/status/2131520232036741592)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-025&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-025)**
+
+---
+
+### No. 33: 3D Christmas tree that resolves into a scannable QR code
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-026.mp4"><img src="../../assets/posters/astra-026.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-026.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-026&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-026) · [打开在线演示](https://bubbbly.com/tree-qr)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Clever, shareable concept; pure Three.js, no 3D files. Views: 34,211 (fxtwitter, 2026-12-12).
+
+**作者:** [@ann_nnng](https://x.com/ann_nnng) | **原帖:** [原帖](https://x.com/ann_nnng/status/2131592670812504109)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-026&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-026)**
+
+---
+
+### No. 34: 3D portrait modeling: GPT-6.2 vs GPT-6.3 Astra
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-027.mp4"><img src="../../assets/posters/astra-027.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-027.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-027&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-027)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Generation-over-generation comparison of a likeness head model; shows 6.3 3D jump. Views: 24,938 (fxtwitter, 2026-12-12).
+
+**作者:** [@j4kcdq](https://x.com/j4kcdq) | **原帖:** [原帖](https://x.com/j4kcdq/status/2131579793409745298)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-027&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-027)**
+
+---
+
+### No. 35: Official launch film made by GPT-6.3 Astra
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-029.mp4"><img src="../../assets/posters/astra-029.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-029.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-029&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-029) · [打开在线演示](https://openai.com/index/introducing-gpt-6-3-astra/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** 15M views. Not a video model -- made with code, animation and video tools via computer use. Process prompts partially published by @dkundel (X article 2131522632688291959). Views: 15,226,789 (fxtwitter, 2026-12-12).
+
+**作者:** [@OpenAI](https://x.com/OpenAI) | **原帖:** [原帖](https://x.com/OpenAI/status/2131466959531442389)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-029&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-029)**
+
+---
+
+### No. 36: Zhuangzi 'Xiaoyao You' 4K film, rendered entirely in original code (28 min)
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-030.mp4"><img src="../../assets/posters/astra-030.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-030.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-030&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-030)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Self-written lighting, waves, wings, particles, volumetric clouds + code-synthesized score. Views: 118,430 (fxtwitter, 2026-12-12).
+
+**作者:** [@lanshu](https://x.com/lanshu) | **原帖:** [原帖](https://x.com/lanshu/status/2131498828822085869)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-030&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-030)**
+
+---
+
+### No. 37: Motion-design video, pure code, ~15 min, $4.36 API
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-031.mp4"><img src="../../assets/posters/astra-031.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-031.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-031&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-031)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Zero external assets/imagegen; cost and time stated -- good for 'motion graphics via code' category. Views: 138,275 (fxtwitter, 2026-12-12).
+
+**作者:** [@notjazii](https://x.com/notjazii) | **原帖:** [原帖](https://x.com/notjazii/status/2131490904997515461)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-031&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-031)**
+
+---
+
+### No. 38: Pelican riding a bicycle -- SVG benchmark
+
+![svg-creative](https://img.shields.io/badge/-svg--creative-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-035.mp4"><img src="../../assets/posters/astra-035.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-035.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-035&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-035)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Standard Simon-Willison-style SVG test; detail (scarf, chain, spokes) correct. Views: 1,901 (fxtwitter, 2026-12-12).
+
+**作者:** [@Densitylucky](https://x.com/Densitylucky) | **原帖:** [原帖](https://x.com/Densitylucky/status/2131476112069079207)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-035&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-035)**
+
+---
+
+### No. 39: 64 KiB demoscene intro written entirely in ARM assembly for M5
+
+![svg-creative](https://img.shields.io/badge/-svg--creative-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-036.mp4"><img src="../../assets/posters/astra-036.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-036.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-036&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-036)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12).
+
+**作者:** [@0x00B1](https://x.com/0x00B1) | **原帖:** [原帖](https://x.com/0x00B1/status/2131492760255369600)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-036&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-036)**
+
+---
+
+### No. 40: 630 reusable C++ 3D video styles (site + repo)
+
+![svg-creative](https://img.shields.io/badge/-svg--creative-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-037.mp4"><img src="../../assets/posters/astra-037.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-037.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-037&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-037) · [打开在线演示](https://cpp-3d-styles.petergostev.chatgpt.site/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Style library for agents to make C++-rendered videos; repo petergpt/cpp-3d-styles (478 stars). Views: 55,900 (fxtwitter, 2026-12-12).
+
+**作者:** [@petergostev](https://x.com/petergostev) | **原帖:** [原帖](https://x.com/petergostev/status/2131482853779349679)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-037&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-037)**
+
+---
+
+### No. 41: Forest parallax website (Astra + Nano Banana 3 images)
+
+![website](https://img.shields.io/badge/-website-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4"><img src="../../assets/posters/astra-038.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [打开在线演示](https://nayuengin.github.io/nano-banana-parallax-demo-astra/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Website artifact combining image-model assets with Astra-built parallax code. Views: 17,154 (fxtwitter, 2026-12-12).
+
+**作者:** [@nayuengin](https://x.com/nayuengin) | **原帖:** [原帖](https://x.com/nayuengin/status/2131488846974210187)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038)**
+
+---
+
+### No. 42: Liquid-glass iOS welcome screen: 7 min (Astra) vs 2h10m (Fable)
+
+![website](https://img.shields.io/badge/-website-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-039.mp4"><img src="../../assets/posters/astra-039.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-039.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-039&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-039)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** UI craft comparison, same prompt (prompt not shown). 272K views. Views: 271,723 (fxtwitter, 2026-12-12).
+
+**作者:** [@jaimintf](https://x.com/jaimintf) | **原帖:** [原帖](https://x.com/jaimintf/status/2131503341771645090)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-039&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-039)**
+
+---
+
+### No. 43: 'Make my scatterplot a little more interesting'
+
+![data-viz](https://img.shields.io/badge/-data--viz-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-040.mp4"><img src="../../assets/posters/astra-040.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-040.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-040&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-040)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Rare data-viz case: a plain scatterplot animated into a whale. Tweet paraphrases the ask ('make my scatterplot a little more interesting'); exact prompt not published. Views: 568 (fxtwitter, 2026-12-12).
+
+**作者:** [@zswang24](https://x.com/zswang24) | **原帖:** [原帖](https://x.com/zswang24/status/2131504274060480616)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-040&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-040)**
+
+---
+
+### No. 44: Transformer built, trained on a Mac, attention heads visualized in chat
+
+![data-viz](https://img.shields.io/badge/-data--viz-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-041.mp4"><img src="../../assets/posters/astra-041.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-041.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-041&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-041)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Interactive education viz: toggling attention heads to see effect. Views: 410 (fxtwitter, 2026-12-12).
+
+**作者:** [@okbinnie](https://x.com/okbinnie) | **原帖:** [原帖](https://x.com/okbinnie/status/2131504412111818797)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-041&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-041)**
+
+---
+
+### No. 45: Messi goal tactical breakdown with arrows + voiceover (from input video)
+
+![video-understanding](https://img.shields.io/badge/-video--understanding-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-042.mp4"><img src="../../assets/posters/astra-042.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-042.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-042&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-042)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** 2.6M views; native video input -> analysis -> narrated explainer video in 30 min. Author bio lists OpenAI. Views: 2,625,049 (fxtwitter, 2026-12-12).
+
+**作者:** [@TheMoustafa_](https://x.com/TheMoustafa_) | **原帖:** [原帖](https://x.com/TheMoustafa_/status/2131471102853722370)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-042&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-042)**
+
+---
+
+### No. 46: Dance video re-enacted as a stick figure (no pose library)
+
+![video-understanding](https://img.shields.io/badge/-video--understanding-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-043.mp4"><img src="../../assets/posters/astra-043.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-043.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-043&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-043)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Model reads joint coordinates from video itself; 287K views. Views: 286,750 (fxtwitter, 2026-12-12).
+
+**作者:** [@miyayu_jp](https://x.com/miyayu_jp) | **原帖:** [原帖](https://x.com/miyayu_jp/status/2131530719952576700)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-043&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-043)**
+
+---
+
+### No. 47: Fictional $10M ARR business end to end: packaging, store, 108 ads
+
+![website](https://img.shields.io/badge/-website-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-044.mp4"><img src="../../assets/posters/astra-044.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-044.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-044&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-044)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Shows end-to-end brand/site/ad generation; self-correction visible at 0:26. Views: 99,964 (fxtwitter, 2026-12-12).
+
+**作者:** [@gregisenberg](https://x.com/gregisenberg) | **原帖:** [原帖](https://x.com/gregisenberg/status/2131501087408407006)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-044&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-044)**
+
+---
+
+### No. 48: TinyWorld: cartoon 3D planet in Three.js (4 runs) + Blender warship benchmark
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+[打开在线演示](https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/)
+
+#### 提示词
+```text
+output a ThreeJS 3D cartoony/comics-like planet, with vibrant life on it: clouds, mountains, city buildings, cars and plane romaing it. It should be possible to orbit around and zoom and see the details. No harness is to be used
+```
+
+**好在哪:** Controlled benchmark: same sealed prompt across models, 4/4 finished, avg 12 min / $2.99; playable outputs side by side. r/OpenAI 251 pts.
+
+**作者:** u/Timisageek | **原帖:** [原帖](https://www.reddit.com/r/OpenAI/comments/1yioji0/gpt63_astra_is_a_beast_at_3d_and_costs_nothing_o/)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-046&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-046)**
+
+---
+
+### No. 49: 'The game the box promised': 1987 Mega Man box-art man as a playable game (~100K LOC)
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+[下载视频](https://youtu.be/YKcLk_Ly9E4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-047) · [打开在线演示](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Image-only input -> invented character/backstory -> large playable game; funny, shareable concept. Via OpenRouter API.
+
+**作者:** u/mtrix-reddit-user | **原帖:** [原帖](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-047)**
+
+---
+
+### No. 50: Strange Loops (GEB): 6m22s code-rendered video essay + 6-experiment interactive field guide
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+[下载视频](https://www.signalandnoise.email/projects/geb-astra/) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-048) · [打开在线演示](https://www.signalandnoise.email/projects/geb-astra/companion/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Fully documented single-shot build: max effort, $10.12, 38m, 120 turns, 43 QA frames, 11,460 frames via canvas->FFmpeg, TTS + procedural score; head-to-head with Gemini.
+
+**作者:** [@signalandnoise.email (Show HN)](https://x.com/signalandnoise.email (Show HN)) | **原帖:** [原帖](https://news.ycombinator.com/item?id=50862998)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-048)**
+
+---
+
+### No. 51: Pocket Arcade: handheld console site with X-ray PCB view and 10 playable carts (official)
+
+![website](https://img.shields.io/badge/-website-blue)
+
+#### 效果
+[打开在线演示](https://pocket.openai.chatgpt.site/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Official frontend showcase; demo live. Attribution per BeatAPI record (official blog carousel), not re-read on the blog text I crawled.
+
+**作者:** [@OpenAI](https://x.com/OpenAI) | **原帖:** [原帖](https://openai.com/index/introducing-gpt-6-3-astra/)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-049)**
+
+---
+
+### No. 52: A sci-fi chase above the rooftops, built with @UnrealEngine, @Blender, and @fal
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-050.mp4"><img src="../../assets/posters/astra-050.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-050.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-050&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-050)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A sci-fi chase above the rooftops, built with @UnrealEngine, @Blender, and @fal. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@kevin_t_ngo](https://x.com/kevin_t_ngo) | **原帖:** [原帖](https://x.com/kevin_t_ngo/status/2132349886591013282)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-050&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-050)**
+
+---
+
+### No. 53: A flight simulator built with @threejs lets you fly around the world in your browser
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-051.mp4"><img src="../../assets/posters/astra-051.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-051.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-051&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-051)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A flight simulator built with @threejs lets you fly around the world in your browser. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@gofelixpy](https://x.com/gofelixpy) | **原帖:** [原帖](https://x.com/gofelixpy/status/2132050455282974891)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-051&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-051)**
+
+---
+
+### No. 54: Fly through a firework in one continuous 10-second shot
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-052.mp4"><img src="../../assets/posters/astra-052.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-052.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-052&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-052)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Fly through a firework in one continuous 10-second shot. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15). Built in Codex Persistent mode; 300 frames in Blender Cycles, all sound synthesized in code, one revision.
+
+**作者:** [@mizugame_22](https://x.com/mizugame_22) | **原帖:** [原帖](https://x.com/mizugame_22/status/2132090662145470798)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-052&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-052)**
+
+---
+
+### No. 55: Watch a whale breach in this ocean simulation
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-054.mp4"><img src="../../assets/posters/astra-054.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-054.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-054&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-054)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Watch a whale breach in this ocean simulation. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@EHuanglu](https://x.com/EHuanglu) | **原帖:** [原帖](https://x.com/EHuanglu/status/2132311506851405966)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-054&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-054)**
+
+---
+
+### No. 56: From a gray 3D model to a sci-fi world above the clouds
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-055.mp4"><img src="../../assets/posters/astra-055.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-055.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-055&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-055)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** From a gray 3D model to a sci-fi world above the clouds. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | **原帖:** [原帖](https://x.com/dhruvalgolakiya/status/2132175187894555069)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-055&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-055)**
+
+---
+
+### No. 57: Fly from snow-covered peaks to a tropical beach in 40 seconds
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-056.mp4"><img src="../../assets/posters/astra-056.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-056.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-056&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-056) · [打开在线演示](https://github.com/Leonxlnx/watershed)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Fly from snow-covered peaks to a tropical beach in 40 seconds. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@LexnLin](https://x.com/LexnLin) | **原帖:** [原帖](https://x.com/LexnLin/status/2131793126889271687)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-056&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-056)**
+
+---
+
+### No. 58: See 144 years of work on the Sagrada Família reimagined in a 3D timelapse
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-057.mp4"><img src="../../assets/posters/astra-057.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-057.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-057&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-057) · [打开在线演示](https://github.com/krishnerkar/sagrada-familia)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** See 144 years of work on the Sagrada Família reimagined in a 3D timelapse. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15). One prompt, ~20 hours: the model gathered archives, blueprints and satellite imagery itself.
+
+**作者:** [@krishnerkar](https://x.com/krishnerkar) | **原帖:** [原帖](https://x.com/krishnerkar/status/2131877531280347304)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-057&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-057)**
+
+---
+
+### No. 59: This designer turned his painting robot’s CAD models and motion data into a short film
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-058.mp4"><img src="../../assets/posters/astra-058.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-058.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-058&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-058)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** This designer turned his painting robot’s CAD models and motion data into a short film. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@dhvanil](https://x.com/dhvanil) | **原帖:** [原帖](https://x.com/dhvanil/status/2132522505122508988)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-058&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-058)**
+
+---
+
+### No. 60: This 4,093-byte program takes you from orbit to street level, stereo soundtrack included
+
+![svg-creative](https://img.shields.io/badge/-svg--creative-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-059.mp4"><img src="../../assets/posters/astra-059.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-059.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-059&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-059) · [打开在线演示](https://demobench.janekm.com/?demo=landfall)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** This 4,093-byte program takes you from orbit to street level, stereo soundtrack included. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@janekm](https://x.com/janekm) | **原帖:** [原帖](https://x.com/janekm/status/2131509568417284606)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-059&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-059)**
+
+---
+
+### No. 61: The creator of this taxi video labeled passing cars by make, model, and estimated value
+
+![video-understanding](https://img.shields.io/badge/-video--understanding-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-060.mp4"><img src="../../assets/posters/astra-060.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-060.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-060&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-060)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** The creator of this taxi video labeled passing cars by make, model, and estimated value. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@gavinpurcell](https://x.com/gavinpurcell) | **原帖:** [原帖](https://x.com/gavinpurcell/status/2132273031494197470)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-060&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-060)**
+
+---
+
+### No. 62: This builder used Astra to pick out the notes in a guitar recording and label them in 3D
+
+![video-understanding](https://img.shields.io/badge/-video--understanding-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-062.mp4"><img src="../../assets/posters/astra-062.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-062.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-062&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-062)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** This builder used Astra to pick out the notes in a guitar recording and label them in 3D. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@bilawalsidhu](https://x.com/bilawalsidhu) | **原帖:** [原帖](https://x.com/bilawalsidhu/status/2132140356338593848)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-062&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-062)**
+
+---
+
+### No. 63: A simulated robot grabs a tool and sweeps 50 cubes into place, a row at a time
+
+![robotics](https://img.shields.io/badge/-robotics-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-063.mp4"><img src="../../assets/posters/astra-063.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-063.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-063&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-063)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A simulated robot grabs a tool and sweeps 50 cubes into place, a row at a time. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@runtimesi](https://x.com/runtimesi) | **原帖:** [原帖](https://x.com/runtimesi/status/2131592184004755529)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-063&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-063)**
+
+---
+
+### No. 64: Detect motion with Wi-Fi signals and a few ESP32 boards
+
+![hardware](https://img.shields.io/badge/-hardware-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-064.mp4"><img src="../../assets/posters/astra-064.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-064.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-064&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-064)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Detect motion with Wi-Fi signals and a few ESP32 boards. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@josegarciaor](https://x.com/josegarciaor) | **原帖:** [原帖](https://x.com/josegarciaor/status/2132056423597322548)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-064&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-064)**
+
+---
+
+### No. 65: 9,627 trace segments on a single multilayer circuit board
+
+![hardware](https://img.shields.io/badge/-hardware-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-065.mp4"><img src="../../assets/posters/astra-065.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-065.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-065&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-065)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** 9,627 trace segments on a single multilayer circuit board. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@Kellyv_ai](https://x.com/Kellyv_ai) | **原帖:** [原帖](https://x.com/Kellyv_ai/status/2131740127005483303)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-065&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-065)**
+
+---
+
+### No. 66: This pocket computer’s designer cut the circuit board from eight layers to six in @kicad_pcb
+
+![hardware](https://img.shields.io/badge/-hardware-blue)
+
+#### 效果
+<a href="https://x.com/rameadows/status/2131852975228473699"><img src="../../assets/posters/astra-066.jpg" width="640"></a>
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** This pocket computer’s designer cut the circuit board from eight layers to six in @kicad_pcb. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@rameadows](https://x.com/rameadows) | **原帖:** [原帖](https://x.com/rameadows/status/2131852975228473699)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-066&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-066)**
+
+---
+
+### No. 67: Follow a signal through a simulated immune cell
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-067.mp4"><img src="../../assets/posters/astra-067.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-067.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-067&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-067)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Follow a signal through a simulated immune cell. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@DeryaTR_](https://x.com/DeryaTR_) | **原帖:** [原帖](https://x.com/DeryaTR_/status/2131507984966504682)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-067&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-067)**
+
+---
+
+### No. 68: A historian used Astra to operate a scanner and digitize a roll of microfilm
+
+![research](https://img.shields.io/badge/-research-blue)
+
+#### 效果
+<a href="https://x.com/HistoryGPT/status/2131737866803839245"><img src="../../assets/posters/astra-068.jpg" width="640"></a>
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A historian used Astra to operate a scanner and digitize a roll of microfilm. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@HistoryGPT](https://x.com/HistoryGPT) | **原帖:** [原帖](https://x.com/HistoryGPT/status/2131737866803839245)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-068&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-068)**
+
+---
+
+### No. 69: How a researcher deciphered coded passages in four Saxon diplomatic letters from the 1840s
+
+![research](https://img.shields.io/badge/-research-blue)
+
+#### 效果
+<a href="https://x.com/deredleritt3r/status/2131507816342966685"><img src="../../assets/posters/astra-069.jpg" width="640"></a>
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** How a researcher deciphered coded passages in four Saxon diplomatic letters from the 1840s. Featured by @OpenAIDevs in "GPT-6.3 Astra: Community Builds" (2026-12-15).
+
+**作者:** [@deredleritt3r](https://x.com/deredleritt3r) | **原帖:** [原帖](https://x.com/deredleritt3r/status/2131507816342966685)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-069&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-069)**
+
+---
+
+## 参与贡献
+
+看到好的 GPT-6.3 Astra 作品？[用 issue 表单投稿](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new?template=submit-prompt.yml)，审核通过后下次更新会自动加入。收录标准见[贡献指南](../../CONTRIBUTING.md)。
+
+## 许可
+
+仓库内容以 [CC BY 4.0](../../LICENSE) 发布。提示词和视频归原作者所有，每条都已注明出处。
+
+---
+
+<p align="center"><sub>本 README 由 data/prompts.json 自动生成 · <a href="https://www.genspark.ai">Genspark</a> · <a href="https://x.com/genspark_ai">@genspark_ai</a></sub></p>
