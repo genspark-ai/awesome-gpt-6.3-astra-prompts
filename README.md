@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-69-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-76-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -32,7 +32,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 69+ |
+| All prompts | Top 120 | All 76+ |
 
 ## What is GPT-6.3 Astra?
 
@@ -45,9 +45,9 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **69** |
+| Prompts in this repo | **76** |
 | Made on Genspark | **0** |
-| Last updated | 2026-12-18 00:23 UTC |
+| Last updated | 2026-12-18 04:01 UTC |
 
 ## Featured
 
@@ -1489,6 +1489,385 @@ _The author did not publish the full prompt. See the source post._
 **Author:** [@deredleritt3r](https://x.com/deredleritt3r) | **Source:** [Source](https://x.com/deredleritt3r/status/2131507816342966685)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-069&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-069)**
+
+---
+
+### No. 70: Crumpled paper ball unfolded and reconstructed from a 20-second video
+
+![video-understanding](https://img.shields.io/badge/-video--understanding-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-070.mp4"><img src="assets/posters/astra-070.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-070.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-070&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-070)
+
+#### Prompt
+```text
+Unfold this piece of paper and reconstruct what it originally looked like.
+```
+
+**Why it works:** The video shows a real video-understanding result: from a 20-second clip of a crumpled page, Astra works out and rebuilds the printed sheet, and the post gives the exact prompt.
+
+**Author:** [@UniverseIce](https://x.com/UniverseIce) | **Source:** [Source](https://x.com/UniverseIce/status/2133044863113527629)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-070&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-070)**
+
+---
+
+### No. 71: Starglade: three.js battle arena game playable on desktop and mobile
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-071.mp4"><img src="assets/posters/astra-071.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-071.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-071&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-071) · [Open the live demo](https://kevintngo.github.io/starglade-astra/)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** A playable browser battle-arena game built with Astra, three.js and fal, with a live demo link in the author's thread.
+
+**Author:** [@kevin_t_ngo](https://x.com/kevin_t_ngo) | **Source:** [Source](https://x.com/kevin_t_ngo/status/2132577679430037902)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-071&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-071)**
+
+---
+
+### No. 72: Kamakura Enoden railway crossing at golden hour: walkable photoreal Three.js scene (38 min)
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-072.mp4"><img src="assets/posters/astra-072.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-072.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-072&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-072)
+
+#### Prompt
+<details><summary>最新の Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。添付写真も参照してください。
+
+【舞台・モチーフ】
+舞台は神奈川県鎌倉市の鎌倉高校前駅近くにある踏切（鎌倉高校前1号踏切）周辺にしてください。海に向かって下る坂道の先に江ノ島電鉄（江ノ電）の単線線路と踏切があり、そのすぐ奥を国道134号線が走り、さらに向こう側には七里ヶ浜の海岸と相模湾、遠くに江の島を望む象徴的なロケーションを再 ...</summary>
+
+```text
+最新の Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。添付写真も参照してください。
+
+【舞台・モチーフ】
+舞台は神奈川県鎌倉市の鎌倉高校前駅近くにある踏切（鎌倉高校前1号踏切）周辺にしてください。海に向かって下る坂道の先に江ノ島電鉄（江ノ電）の単線線路と踏切があり、そのすぐ奥を国道134号線が走り、さらに向こう側には七里ヶ浜の海岸と相模湾、遠くに江の島を望む象徴的なロケーションを再現してください。
+黄色と黒の遮断機、赤く点滅する踏切警報機と方向指示器、バラスト（砕石）の敷かれた線路と架線柱・架線、坂道沿いのコンクリート擁壁やガードレール、カーブミラー、道路標識、電柱と電線、路面の「止まれ」や横断歩道の白線、そして踏切を通過するレトロな緑とクリーム色の江ノ電車両など、現地特有のディテールを徹底的に作り込んでください。
+空間は均一にせず、海沿いならではの潮風による金属部の錆や塩害の白化、アスファルトの摩耗やひび割れ、白線の塗装剥がれ、コンクリートの雨だれや苔など、日常的な使用感と経年変化をリアルに表現してください。乾いたアスファルトや砕石・コンクリートといったマットな素材と、西日を強く反射する相模湾の波打つ水面、江ノ電の塗装ボディやガラス窓、金属レールやガードレールといった光沢のある素材のラフネス差によるコントラストを強調し、実写的な説得力を持たせてください。
+
+【ライティングと大気表現】
+外は晴れたゴールデンアワー（夕暮れ時）とし、相模湾と江の島方面から低い角度で差し込む強い西日（逆光〜半逆光）によって、海面の眩いスペキュラー反射（きらめき）と、踏切や電柱・江ノ電のシルエット、路面に長く伸びる影による劇的な明暗のコントラストを作り出してください。海沿い特有のわずかな潮霧（ボリューメトリックな空気感・大気散乱）と、赤く光る踏切警報機や江ノ電のヘッドライト・室内灯との色温度の対比も取り入れてください。
+
+【カメラと体験設計】
+リアルな一人称視点の歩行体験としてプレイできるようにしてください。ボディカメラを装着して坂道の上から踏切周辺・海沿いを歩き回っているような感覚を目指し、適切なアイレベル（目線の高さ）、歩行時の微細な揺れ（ヘッドボブ）、広角レンズ特有のパース感、露出の自動調整（Auto Exposure）、わずかなレンズ歪みやフィルムグレインなど、生々しく（グリッティで）実写映像に近いカメラワークとポストプロセスを実装してください。
+
+【開発ワークフローと品質基準】
+- 必要な参考画像を積極的に取得し、視覚理解ツールを活用してください。
+- コードを書くだけで終わらせず、実際にブラウザ上でシーンを起動・歩行し、複数の視点（坂道の上からの定番アングル、踏切の至近距離、海側など）からスクリーンショットを撮影して視覚的に評価してください。スケール感の破綻、ライティングの白飛び・黒つぶれ、オブジェクトの浮き、CG特有の不自然さを検知し、リファレンスに近づくまで反復的に改善（ルックデブ）を行ってください。
+- サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・海面と大気シェーダー」「坂道・線路・国道134号線・海岸線の空間構造」「踏切設備・江ノ電車両・架線・ガードレール・標識などの細部プロップ」「潮風で風化した金属・摩耗したアスファルト・バラストのオリジナルテクスチャ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。
+```
+
+</details>
+
+**Why it works:** The post publishes a full, detailed Japanese prompt (HDR global illumination, body-cam walk, a self-check loop, subagents) next to a strong result made in 38 minutes on max effort.
+
+**Author:** [@norio](https://x.com/norio) | **Source:** [Source](https://x.com/norio/status/2132485780388073814)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-072&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-072)**
+
+---
+
+### No. 73: Strata: continuous zoom from quarks upward, as a live explorable 3D scene
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-073.mp4"><img src="assets/posters/astra-073.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-073.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-073&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-073) · [Open the live demo](https://strata-silicon-vista.openai.chatgpt.site/)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** A continuous camera journey across scales; the author's thread says it is a live scene you can scroll through and rotate at the linked URL.
+
+**Author:** [@Dimillian](https://x.com/Dimillian) | **Source:** [Source](https://x.com/Dimillian/status/2131474675746083104)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-073&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-073)**
+
+---
+
+### No. 74: Three Three.js worlds in 45 minutes: Staubbach Falls, Philosopher's Path, Oia
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-074.mp4"><img src="assets/posters/astra-074.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-074.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-074&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-074) · [Open the live demo](https://staubbach-valley.gardenbook512.chatgpt.site)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** Three code-only 3D worlds, each with a live demo (philosophers-path-kyoto and oia-santorini are on the same host), plus prompts and source on GitHub (github.com/bhavani2-c/staubbach-falls).
+
+**Author:** [@Bhavani_00007](https://x.com/Bhavani_00007) | **Source:** [Source](https://x.com/Bhavani_00007/status/2133257759093383516)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-074&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-074)**
+
+---
+
+### No. 75: Mona Lisa recreated in SVG
+
+![svg-creative](https://img.shields.io/badge/-svg--creative-blue)
+
+#### Result
+<a href="https://x.com/diegocabezas01/status/2132185283244281884"><img src="assets/posters/astra-075.jpg" width="640"></a>
+
+#### Prompt
+```text
+Create the Mona Lisa in SVG
+```
+
+**Why it works:** The post's image is the Astra SVG output with its full verbatim prompt; the Fable output appears only in the quoted post.
+
+**Author:** [@diegocabezas01](https://x.com/diegocabezas01) | **Source:** [Source](https://x.com/diegocabezas01/status/2132185283244281884)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-075&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-075)**
+
+---
+
+### No. 76: The Bell Fishers: 40s photoreal short film from a custom C++/Metal ray tracer
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-076.mp4"><img src="assets/posters/astra-076.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-076.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-076&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-076)
+
+#### Prompt
+<details><summary>Create a 40-second, extraordinarily photorealistic cinematic short film called The Bell Fishers, set in an original world where an entire ocean is suspended approximately 100 meters above the surface of the Earth.
+
+Beneath the ocean lies an abandoned Mediterranean coastal city, f ...</summary>
+
+```text
+Create a 40-second, extraordinarily photorealistic cinematic short film called The Bell Fishers, set in an original world where an entire ocean is suspended approximately 100 meters above the surface of the Earth.
+
+Beneath the ocean lies an abandoned Mediterranean coastal city, filled with centuries-old architecture, terracotta rooftops, narrow cobblestone streets, monumental cathedrals, crumbling aqueducts, and overgrown gardens. Above it, ships navigate an endless expanse of open water, completely unaware of the extraordinary world visible beneath their hulls except through the depths of the sea.
+
+The inhabitants of this world have adapted to this impossible geological phenomenon. They live on enormous floating settlements on the surface of the suspended ocean and use industrial fishing vessels to salvage the remains of their former civilization from the abandoned cities below.
+
+The film follows the retrieval of the last bronze bell from the cathedral of a forgotten city.
+
+There is exactly one impossible physical phenomenon in this universe. The ocean is suspended in the sky. Every other aspect of the world should behave with extraordinary physical realism. Gravity, momentum, buoyancy, atmospheric scattering, fluid dynamics, material interactions, mechanical tension, and the propagation of light and sound should all feel completely believable.
+
+The film should feel like an expensive, live-action, large-format science-fiction production photographed in a real place. It should be mysterious, breathtakingly beautiful, emotionally powerful, and unlike anything the viewer has ever seen.
+
+0–4s — Something Is Wrong
+
+Open with a locked-off, ground-level shot of a beautiful, abandoned Italian-style street in the early morning. Weathered limestone buildings, faded pastel shutters, climbing ivy, broken terracotta pots, and wildflowers growing between cobblestones.
+
+A small puddle occupies the foreground. Its surface begins to vibrate.
+
+Enormous, slowly moving patterns of refracted turquoise sunlight ripple across the street and surrounding architecture. An impossibly large shadow passes over the buildings, plunging the entire street into darkness.
+
+In the reflection of the puddle, we briefly see the unmistakable silhouette of a gigantic ship passing through the sky.
+
+Do not reveal the ocean yet.
+
+4–9s — The Impossible Sky
+
+Cut to an extraordinary, ultra-wide establishing shot from the rooftop of an abandoned cathedral.
+
+Reveal the entire city stretching toward the distant mountains. Above it, occupying most of the composition, is the undulating underside of an enormous suspended ocean.
+
+Millions of tons of brilliant turquoise water hang in the sky. Sunlight penetrates through its depths, producing enormous volumetric shafts of light that slowly sweep across the architecture below. Schools of fish swim directly overhead. The silhouettes of ships move through distant layers of water. The lower boundary of the ocean undulates gently, occasionally shedding enormous droplets that fall like isolated rainstorms onto the city.
+
+The camera barely moves. Allow the viewer to comprehend the impossible scale of what they are witnessing.
+
+9–13s — The Fishermen
+
+Cut to the surface of the ocean.
+
+A heavily weathered, rust-red salvage vessel rocks violently in the open sea beneath a brilliant morning sun. Its enormous mechanical winches rotate under tension. Thick steel cables disappear into the turbulent water.
+
+Show an intimate sequence of cinematic mechanical details. Saltwater running down corroded steel. Enormous gears engaging. Individual strands of braided cable tightening under load. A gloved hand operating an old brass control lever. Spray exploding against the side of the hull.
+
+The machinery should feel heavy, functional, dangerous, and deeply familiar to the people operating it.
+
+13–18s — The Last Bell
+
+Cut back beneath the ocean, inside the exposed ruins of a monumental cathedral bell tower.
+
+An enormous, intricately engraved bronze bell hangs from a deteriorating wooden support structure. Its surface is covered in centuries of oxidation, beautiful green patina, worn inscriptions, and accumulated dust.
+
+A mechanical salvage apparatus suspended from steel cables descending from the ocean above has secured itself around the bell's crown.
+
+The cables become taut.
+
+The wooden structure begins to splinter under the load. Dust falls through shafts of turquoise sunlight. Pigeons erupt from the surrounding architecture. The enormous bell shifts for the first time in decades, producing a deep, haunting metallic resonance.
+
+The remaining support structure gives way, and the bell begins to rise.
+
+18–32s — The Impossible Shot
+
+This is the centerpiece of the entire film. Execute this sequence as one uninterrupted, physically continuous camera shot, without cuts, dissolves, hidden transitions, or changes of environment through image manipulation.
+
+Begin immediately alongside the enormous bronze bell as it rises above the cathedral tower. The camera travels upward with it, maintaining a close three-quarter composition as the abandoned city falls away beneath us.
+
+The bell rotates slowly under the tension of its cables. Broken pieces of timber, dust, and fragments of masonry fall away under gravity. The camera gently orbits the bell, revealing the vast expanse of the suspended ocean directly overhead.
+
+As the bell approaches the lower surface of the ocean, the lighting becomes increasingly complex. Moving caustics race across its engraved bronze surface. Individual droplets detach from the enormous undulating boundary above and strike the camera lens.
+
+Then the bell enters the ocean from underneath.
+
+The lower water surface deforms around the bell. Water stretches downward in enormous translucent sheets before breaking apart into thousands of individual droplets. Air becomes trapped inside the hollow bell. Turbulent vortices, bubbles, foam, and displaced water surround the rising object.
+
+Follow the bell directly through the lower air-water boundary.
+
+The camera is now completely underwater. The entire visual and acoustic character of the film changes instantaneously. Direct sunlight is replaced by scattered blue-green illumination. The city beneath us becomes distorted through the moving lower boundary of the ocean. Schools of silver fish scatter around the ascending bell. Thousands of air bubbles rise past the camera, reflecting and refracting the surrounding environment.
+
+The surface above grows brighter. The enormous dark hull of the salvage vessel emerges through the underwater haze. Its propellers, corroded hull, ropes, and suspended equipment become increasingly visible.
+
+Finally, the bell breaches the upper surface of the ocean.
+
+Follow it through the water into brilliant, blinding morning sunlight. An enormous volume of seawater pours from the bell's interior and cascades down its engraved surface. Thousands of droplets scatter in slow, beautifully backlit arcs. The camera lens is partially covered in water, which drains away naturally under gravity.
+
+The camera emerges beside the salvage vessel as the bell swings suspended above the open ocean.
+
+This entire fourteen-second shot must take place within a single, spatially consistent three-dimensional environment. The viewer should be able to follow the complete physical journey of the bell from the abandoned civilization below to the world above.
+
+Design the ocean depth, tower elevation, winch speed, camera trajectory, and physical dimensions of the environment specifically to make this shot achievable and convincing.
+
+32–36s — Its Voice
+
+Cut to an intimate close-up of the enormous wet bronze bell suspended above the deck of the vessel.
+
+Water continues to drip from its lower edge. Morning sunlight reveals intricate engravings beneath centuries of corrosion. The vessel rocks gently beneath it.
+
+A weathered human hand reaches into the frame and releases the bell's restrained clapper.
+
+The bell rings.
+
+Allow the sound to resonate across the apparently empty ocean. Remove almost every other element of the soundtrack.
+
+36–40s — Home
+
+Cut to an extraordinarily wide, elevated telephoto shot looking beyond the salvage vessel.
+
+Reveal an entire floating Mediterranean city extending to the horizon.
+
+Thousands of interconnected vessels, floating gardens, salvaged terracotta rooftops, suspended bridges, windmills, enormous pontoons, and beautiful fragments of ancient architecture have been assembled into a thriving civilization on the surface of the ocean.
+
+The architectural details should unmistakably echo the abandoned city we saw beneath the water. Recognizable turquoise shutters, pale limestone arches, and the distinctive silhouette of the original cathedral have been reconstructed above the waves.
+
+At the center of the settlement stands a magnificent bell tower with one conspicuously empty arch.
+
+One by one, distant bells across the floating city begin to answer the returning bell.
+
+Hold the composition. Cut to black.
+
+Art direction
+
+Create a completely original visual identity rooted in Mediterranean architecture, nineteenth-century maritime engineering, traditional fishing communities, and monumental speculative fiction.
+
+The world should feel ancient, warm, tactile, and deeply human. Combine sun-bleached limestone, oxidized copper, weathered bronze, faded terracotta, peeling paint, salt-stained timber, rust-red industrial steel, and extraordinary shades of translucent turquoise water.
+
+Every surface should tell a story. Include accumulated salt deposits, barnacles, structural repairs, moss, lichen, weathering, individual roof tiles, chipped plaster, corroded fasteners, braided ropes, subtle imperfections in glass, and vegetation reclaiming abandoned architecture.
+
+Create a strong visual distinction between the two worlds. The abandoned city beneath the ocean should feel quiet, dreamlike, mysterious, and illuminated by constantly shifting underwater light. The civilization above should feel warm, brilliant, windswept, alive, and filled with the optimism of a new beginning.
+
+Develop every environment, architectural design, vessel, object, and visual element from scratch. Create an entirely original universe without recognizable references to existing fictional franchises or cinematic scenes.
+
+Water and optical simulation
+
+Treat the rendering of water as the central technical challenge of this project. I want this to be among the most convincing simulations of water ever produced by a custom renderer within the available time.
+
+Implement a physically informed ocean system with multiple scales of wave motion, from enormous swells to centimeter-scale capillary waves.
+
+The suspended ocean must have two independently animated physical boundaries, a turbulent upper surface and a gently undulating lower surface, enclosing a continuous three-dimensional volume of water.
+
+Implement the following phenomena to the highest fidelity achievable.
+- Physically based reflection and refraction across multiple air-water interfaces.
+- Fresnel reflectance and total internal reflection.
+- Wavelength-dependent absorption and underwater light scattering.
+- Dynamic refractive caustics projected onto complex architectural geometry.
+- Volumetric underwater light shafts and suspended particulate matter.
+- Localized fluid displacement around moving three-dimensional objects.
+- Surface tension, thin water sheets, droplets, turbulent foam, spray, bubbles, and splashes.
+- Water accumulating on and draining from intricate geometric surfaces.
+- Physically convincing wet materials with changing roughness and reflectivity.
+- Water droplets interacting with the camera lens, producing localized optical distortion.
+- Realistic transitions between underwater and above-water exposure, contrast, and color response.
+Pay particular attention to the interaction between the bronze bell and both water boundaries. The water should react convincingly to the bell's precise geometry, velocity, mass, orientation, and hollow interior.
+
+Maintain physical and temporal continuity throughout the entire sequence. Every reflection should correspond to the surrounding environment. Every shadow should have a coherent source. Waves should propagate naturally. Bubbles should rise. Objects should possess believable weight, momentum, and inertia.
+
+Cinematography
+
+Simulate a large-format digital cinema camera paired with vintage anamorphic lenses. Render in a 2.39:1 cinematic aspect ratio at 24fps, with physically accurate motion blur, a natural 180-degree shutter angle, realistic depth of field, subtle chromatic aberration, lens breathing, optical distortion, highlight halation, delicate film grain, and beautifully restrained anamorphic lens flares.
+
+Use deliberate compositions inspired by the principles of classical fine-art photography. Pay close attention to negative space, foreground framing, atmospheric perspective, visual hierarchy, color separation, and the relationship between human-scale objects and monumental environments.
+
+Limit camera movement to moments where it meaningfully contributes to the storytelling. The fourteen-second continuous shot should feel extraordinary precisely because the surrounding shots are so deliberate and restrained.
+
+Avoid video game aesthetics, excessive saturation, artificial bloom, overly clean procedural surfaces, weightless movement, conspicuous repetition, and generic cinematic post-processing.
+
+Every frame should look like a photograph of something that could never exist.
+
+Sound design
+
+Create a completely original synchronized soundscape. Record or procedurally synthesize the sound of wind moving through abandoned streets, distant birds, creaking timber, mechanical winches, steel cables under tension, ocean waves, underwater turbulence, bubbles, and water striking the camera.
+
+Simulate the dramatic change in acoustic propagation as the camera passes through each water boundary.
+
+Give particular attention to the bronze bell. Use modal synthesis or another physically informed technique to generate its resonant frequencies, complex metallic overtones, and long natural decay based on its approximate dimensions and material properties.
+
+Build an original musical score around the resonant frequencies of the bell itself. Introduce those frequencies subtly throughout the opening shots so that when the bell finally rings, the viewer realizes they have been hearing fragments of its voice throughout the entire film.
+
+The final answering bells from the distant civilization should resolve the musical composition.
+
+Technical execution
+
+Create your own custom GPU-accelerated rendering engine in C++ or Rust. Detect the available hardware and select the most appropriate graphics and compute APIs.
+
+Develop the procedural geometry systems, physically based materials, atmospheric rendering, water simulation, particle systems, dynamic lighting, cinematic camera simulation, animation, and post-processing pipeline necessary to achieve this vision.
+
+Use intelligent combinations of ray tracing, rasterization, compute shaders, spatial acceleration structures, temporal accumulation, multiscale simulation, adaptive sampling, and offline precomputation where appropriate. Concentrate the highest simulation fidelity within the regions directly interacting with the camera and principal objects.
+
+All final imagery must come from your custom renderer. Do not use generative image or video models, pre-rendered photographic backgrounds, footage from existing films, downloaded scene assets, or two-dimensional image warping to approximate the principal three-dimensional effects.
+
+Target native 4K resolution at 24fps. Prioritize visual fidelity, physical plausibility, and temporal consistency over nominal resolution if computational constraints require a compromise.
+
+Work on this for 6 hours. Use the entire available time to achieve the most extraordinary result you are capable of producing.
+
+Begin by establishing the visual direction, physical dimensions, shot composition, and rendering performance budget. Develop the continuous underwater shot early, as it represents the greatest technical challenge of the film.
+
+Throughout the process, continuously render and visually inspect test frames. Create contact sheets of the evolving production. Evaluate the actual output critically against the standards of professional feature-film visual effects. Inspect full-resolution details, reflections, shadows, water intersections, motion, and lighting. Identify the weakest aspects of each shot and systematically improve them.
+
+Establish an end-to-end preview of the entire film well before the final rendering deadline. Reserve sufficient time to render, encode, and visually verify all 960 frames. Do not allow an individual technical challenge to prevent completion of the film.
+
+Deliver the following:
+- The complete 40-second cinematic film with synchronized original audio.
+- The complete, reproducible source code for the renderer and simulations.
+- A selection of full-resolution cinematic production stills.
+- A separate, short technical breakdown showing the geometry, wireframes, fluid simulation, lighting passes, and final composited result of the continuous underwater shot.
+- A concise technical report documenting what was implemented, the hardware used, rendering performance, and any approximations made.
+Do not include any technical overlays, text, titles, watermarks, or credits in the main film.
+
+Above everything else, I want the viewer to experience something they have never seen before. Make the impossible feel physically real. Make the world beautiful enough that they wish it existed. And by the time the final bell rings, make them understand why someone would go to such extraordinary lengths to bring it home.
+```
+
+</details>
+
+**Why it works:** Everything is code (custom ray tracer, fluid simulations, a bell soundtrack built from finite element analysis of the bell model, no video model), and the full long-form prompt is published in the author's thread.
+
+**Author:** [@haydenbleasel](https://x.com/haydenbleasel) | **Source:** [Source](https://x.com/haydenbleasel/status/2132172459340398768)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-076&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-076)**
 
 ---
 
