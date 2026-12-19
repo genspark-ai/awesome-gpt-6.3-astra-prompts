@@ -21,7 +21,7 @@
   <a href="https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery">ギャラリー</a> · <a href="#注目">注目</a> · <a href="#すべてのプロンプト">すべてのプロンプト</a> · <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new?template=submit-prompt.yml">プロンプトを投稿</a> · <a href="../../CONTRIBUTING.md">コントリビュート</a>
 </p>
 
-> すべてのプロンプトに原作者と元投稿のリンクを記載しています。**Genspark で生成** と表示された動画は、同じプロンプトで私たちが生成したものです。削除をご希望の権利者の方は [issue を作成](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new) してください。速やかに対応します。
+> すべてのプロンプトに原作者と元投稿のリンクを記載しています。削除をご希望の権利者の方は [issue を作成](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new) してください。速やかに対応します。
 
 ## README と Genspark の違い
 
@@ -46,8 +46,7 @@
 | | |
 |---|---|
 | このリポジトリのプロンプト数 | **76** |
-| Genspark で生成 | **0** |
-| 最終更新 | 2026-12-19 00:22 UTC |
+| 最終更新 | 2026-12-19 00:52 UTC |
 
 ## 注目
 

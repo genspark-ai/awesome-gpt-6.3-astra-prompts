@@ -21,7 +21,7 @@
   <a href="https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery">图库</a> · <a href="#精选">精选</a> · <a href="#全部提示词">全部提示词</a> · <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new?template=submit-prompt.yml">提交提示词</a> · <a href="../../CONTRIBUTING.md">参与贡献</a>
 </p>
 
-> 所有提示词都注明原作者并附原帖链接。标有 **Genspark 实测** 的片子，是我们用同一条提示词自己生成的。如果你是内容所有者并希望删除，请[提交 issue](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new)，我们会尽快处理。
+> 所有提示词都注明原作者并附原帖链接。如果你是内容所有者并希望删除，请[提交 issue](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new)，我们会尽快处理。
 
 ## README 与 Genspark 对比
 
@@ -46,8 +46,7 @@
 | | |
 |---|---|
 | 本仓库提示词数 | **76** |
-| Genspark 实测 | **0** |
-| 最近更新 | 2026-12-19 00:22 UTC |
+| 最近更新 | 2026-12-19 00:52 UTC |
 
 ## 精选
 

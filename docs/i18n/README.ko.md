@@ -21,7 +21,7 @@
   <a href="https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery">갤러리</a> · <a href="#추천">추천</a> · <a href="#전체-프롬프트">전체 프롬프트</a> · <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new?template=submit-prompt.yml">프롬프트 제출</a> · <a href="../../CONTRIBUTING.md">기여하기</a>
 </p>
 
-> 모든 프롬프트에는 원작자와 원본 게시물 링크를 표기했습니다. **Genspark 생성** 표시가 있는 영상은 같은 프롬프트로 저희가 직접 만든 것입니다. 삭제를 원하시는 권리자는 [issue를 남겨 주세요](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new). 바로 삭제하겠습니다.
+> 모든 프롬프트에는 원작자와 원본 게시물 링크를 표기했습니다. 삭제를 원하시는 권리자는 [issue를 남겨 주세요](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new). 바로 삭제하겠습니다.
 
 ## README와 Genspark 비교
 
@@ -46,8 +46,7 @@
 | | |
 |---|---|
 | 이 저장소의 프롬프트 수 | **76** |
-| Genspark 생성 | **0** |
-| 마지막 업데이트 | 2026-12-19 00:22 UTC |
+| 마지막 업데이트 | 2026-12-19 00:52 UTC |
 
 ## 추천
 
