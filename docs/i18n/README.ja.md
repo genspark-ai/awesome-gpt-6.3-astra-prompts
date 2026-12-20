@@ -21,6 +21,8 @@
   <a href="https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery">ギャラリー</a> · <a href="#注目">注目</a> · <a href="#すべてのプロンプト">すべてのプロンプト</a> · <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new?template=submit-prompt.yml">プロンプトを投稿</a> · <a href="../../CONTRIBUTING.md">コントリビュート</a>
 </p>
 
+<p align="center"><a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts">役に立ったら ⭐ をお願いします。ほかのクリエイターにも届きやすくなります。</a></p>
+
 > すべてのプロンプトに原作者と元投稿のリンクを記載しています。削除をご希望の権利者の方は [issue を作成](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new) してください。速やかに対応します。
 
 ## README と Genspark の違い
@@ -46,7 +48,7 @@
 | | |
 |---|---|
 | このリポジトリのプロンプト数 | **76** |
-| 最終更新 | 2026-12-20 00:24 UTC |
+| 最終更新 | 2026-12-20 00:34 UTC |
 
 ## 注目
 
@@ -1869,6 +1871,11 @@ Above everything else, I want the viewer to experience something they have never
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-076&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-076)**
 
 ---
+
+## Genspark のほかのプロンプト集
+
+- [Awesome HappyWan Prompts](https://github.com/genspark-ai/awesome-happywan-prompts): Alibaba の動画モデル HappyWan のプロンプト集。各プロンプトに完成動画付き
+- [GenOffice](https://github.com/genspark-ai/genoffice): オープンソースの AI Office スイート。ドキュメント、スプレッドシート、スライド、PDF に AI エージェントを内蔵
 
 ## コントリビュート
 

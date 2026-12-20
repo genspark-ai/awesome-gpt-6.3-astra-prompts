@@ -29,5 +29,27 @@
    "지속 모드에서는 하나의 요청을 몇 시간씩 이어서 작업합니다.",
    "Genspark Media Studio에서 이 프롬프트를 실행하면 GPT-6.3 Astra가 전체 제작을 지휘합니다."
   ]
- }
+ },
+ "siblings": [
+  {
+   "name": "Awesome HappyWan Prompts",
+   "repo": "genspark-ai/awesome-happywan-prompts",
+   "about": {
+    "en": "prompts for Alibaba's HappyWan video model, each with the finished clip",
+    "zh": "阿里 HappyWan 视频模型的提示词，每条都附成片",
+    "ja": "Alibaba の動画モデル HappyWan のプロンプト集。各プロンプトに完成動画付き",
+    "ko": "Alibaba의 HappyWan 영상 모델 프롬프트 모음, 프롬프트마다 완성 영상 포함"
+   }
+  },
+  {
+   "name": "GenOffice",
+   "repo": "genspark-ai/genoffice",
+   "about": {
+    "en": "the open-source AI Office suite: Docs, Sheets, Slides and PDF with a built-in AI agent",
+    "zh": "开源 AI 办公套件：文档、表格、幻灯片和 PDF，内置 AI 助手",
+    "ja": "オープンソースの AI Office スイート。ドキュメント、スプレッドシート、スライド、PDF に AI エージェントを内蔵",
+    "ko": "오픈소스 AI 오피스 제품군: 문서, 스프레드시트, 슬라이드, PDF에 AI 에이전트 내장"
+   }
+  }
+ ]
 }

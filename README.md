@@ -21,6 +21,8 @@
   <a href="https://www.genspark.ai/tools/gpt-6-3-astra-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=gallery">Gallery</a> · <a href="#featured">Featured</a> · <a href="#all-prompts">All prompts</a> · <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new?template=submit-prompt.yml">Submit a prompt</a> · <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
+<p align="center"><a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts">If this list saves you time, a ⭐ helps other creators find it.</a></p>
+
 > All prompts are credited to their original authors and linked to the source post. If you own content here and want it removed, [open an issue](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/issues/new) and we will take it down promptly.
 
 ## README vs Genspark
@@ -46,7 +48,7 @@
 | | |
 |---|---|
 | Prompts in this repo | **76** |
-| Last updated | 2026-12-20 00:24 UTC |
+| Last updated | 2026-12-20 00:34 UTC |
 
 ## Featured
 
@@ -1869,6 +1871,11 @@ Above everything else, I want the viewer to experience something they have never
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-076&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-076)**
 
 ---
+
+## More prompt libraries from Genspark
+
+- [Awesome HappyWan Prompts](https://github.com/genspark-ai/awesome-happywan-prompts): prompts for Alibaba's HappyWan video model, each with the finished clip
+- [GenOffice](https://github.com/genspark-ai/genoffice): the open-source AI Office suite: Docs, Sheets, Slides and PDF with a built-in AI agent
 
 ## Contribute
 
