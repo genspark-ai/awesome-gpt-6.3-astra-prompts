@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-76-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-77-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 둘러보기 | 목록 | 필터가 있는 갤러리 |
 | 프롬프트 실행 | 복사해서 붙여넣기 | 클릭 한 번, 자동 입력 |
 | 수정·리믹스 | - | 한 줄만 바꿔 다시 생성 |
-| 전체 프롬프트 | 상위 120개 | 전체 76+개 |
+| 전체 프롬프트 | 상위 120개 | 전체 77+개 |
 
 ## GPT-6.3 Astra란?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **76** |
-| 마지막 업데이트 | 2026-12-23 00:23 UTC |
+| 이 저장소의 프롬프트 수 | **77** |
+| 마지막 업데이트 | 2026-12-23 02:07 UTC |
 
 ## 추천
 
@@ -1869,6 +1869,46 @@ Above everything else, I want the viewer to experience something they have never
 **작성자:** [@haydenbleasel](https://x.com/haydenbleasel) | **원본 게시물:** [원본 게시물](https://x.com/haydenbleasel/status/2132172459340398768)
 
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-076&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-076)**
+
+---
+
+### No. 77: Photoreal zombie shooter in an abandoned Paris subway, custom WebGPU engine (Persistent)
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-077.mp4"><img src="../../assets/posters/astra-077.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-077.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-077&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-077)
+
+#### 프롬프트
+<details><summary>Build an original, highly photorealistic first-person zombie shooter set in an abandoned Paris subway station. Make it playable in a desktop browser using a custom WebGPU engine.
+
+Graphics — Aim for AAA-quality cinematic realism. Use physically based materials, photogrammetry ass ...</summary>
+
+```text
+Build an original, highly photorealistic first-person zombie shooter set in an abandoned Paris subway station. Make it playable in a desktop browser using a custom WebGPU engine.
+
+Graphics — Aim for AAA-quality cinematic realism. Use physically based materials, photogrammetry assets, global illumination, HDR, volumetric lighting, realistic shadows and reflections. Fill the environment with destroyed trains, rubble, graffiti, exposed infrastructure, water, fire and environmental storytelling. Make it incredibly detailed, gritty and messy.
+
+Gunplay — Create a realistic bodycam experience with detailed weapons, anatomically correct hands, natural movement, convincing reloads, recoil, muzzle flashes, spatial audio and visceral enemy reactions. Study real-world video references for animation.
+
+Gameplay — Make it an addictive arcade high-score game with increasingly difficult waves, location-based damage and scoring, animated kill rewards, combo multipliers and leaderboards. Give it a distinctive, polished arcade UI.
+
+Execution — Use as many parallel agents as available. Source high-quality, generate original assets where needed. Build everything end to end.
+
+Continuously playtest the actual game, capture screenshots and videos, critically evaluate the results, improve weak areas and profile performance. Keep iterating on graphics, animation, gameplay and optimization until the result feels exceptional.
+
+Give me a playable local build. Surprise me with how good it is.
+```
+
+</details>
+
+**좋은 점:** The clip shows a playable first-person arcade shooter Astra built end to end in Persistent mode in a couple of hours, and the author posted the full prompt in the thread.
+
+**작성자:** [@Dimillian](https://x.com/Dimillian) | **원본 게시물:** [원본 게시물](https://x.com/Dimillian/status/2135450206284214565)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-077&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-077)**
 
 ---
 
