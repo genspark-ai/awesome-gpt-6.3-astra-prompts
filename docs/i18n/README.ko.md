@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-86-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-94-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 둘러보기 | 목록 | 필터가 있는 갤러리 |
 | 프롬프트 실행 | 복사해서 붙여넣기 | 클릭 한 번, 자동 입력 |
 | 수정·리믹스 | - | 한 줄만 바꿔 다시 생성 |
-| 전체 프롬프트 | 상위 120개 | 전체 86+개 |
+| 전체 프롬프트 | 상위 120개 | 전체 94+개 |
 
 ## GPT-6.3 Astra란?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **86** |
-| 마지막 업데이트 | 2026-12-26 02:24 UTC |
+| 이 저장소의 프롬프트 수 | **94** |
+| 마지막 업데이트 | 2026-12-26 02:42 UTC |
 
 ## 추천
 
@@ -2144,6 +2144,195 @@ make me an ultra realistic scene in code…use 10 subagents all on fast, you hav
 **작성자:** [@RezAIT00](https://x.com/RezAIT00) | **원본 게시물:** [원본 게시물](https://x.com/RezAIT00/status/2136581543560614250)
 
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-086&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-086)**
+
+---
+
+### No. 87: A Japanese back alley after the rain, walkable in Three.js
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-087.mp4"><img src="../../assets/posters/astra-087.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-087.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-087&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-087)
+
+#### 프롬프트
+<details><summary>Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。
+
+【舞台・モチーフ】
+舞台は雨上がりの日本の住宅街の細い路地（生活道路）にしてください。両側には瓦屋根やモルタル壁・板張りの古い2階建て日本家屋が密集して並び、ブロック塀や木製の塀、門柱と番地プレート、玄関先の植木鉢や植え込み、エアコンの室外機、雨樋、側溝（U字溝）など、日常の生活感が漂うディテールを徹底的に作り込んでください。
+頭上 ...</summary>
+
+```text
+Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。
+
+【舞台・モチーフ】
+舞台は雨上がりの日本の住宅街の細い路地（生活道路）にしてください。両側には瓦屋根やモルタル壁・板張りの古い2階建て日本家屋が密集して並び、ブロック塀や木製の塀、門柱と番地プレート、玄関先の植木鉢や植え込み、エアコンの室外機、雨樋、側溝（U字溝）など、日常の生活感が漂うディテールを徹底的に作り込んでください。
+頭上にはコンクリートの電柱と複雑に交差する電線・引き込み線を張り巡らせ、家々の間からは大きな庭木（松や広葉樹）が路地へ張り出すように配置してください。緩やかにカーブする路地の奥には、ヘッドライトを点灯させた車が1台見える構成にしてください。
+空間は均一にせず、アスファルトのひび割れや摩耗、外壁の雨だれ・汚れ、塀の苔や風化といったリアルな使用感を表現してください。特に、雨上がりの濡れたアスファルト路面と随所にできた水たまりによる強い鏡面反射と、乾きかけた舗装面・モルタル・木材などのマットな質感とのラフネス差によるコントラストを強調し、実写的な説得力を持たせてください。
+
+【ライティングと大気表現】
+時間帯は雨上がりの夕暮れ時（ゴールデンアワーからブルーアワーへ移り変わるマジックアワー）としてください。空には夕日に照らされてオレンジ・ピンク・紫から深い青へとグラデーションする立体的な積雲（入道雲）を配置し、大きな庭木や電線・屋根のシルエットを際立たせてください。
+冷たく澄んだ夕暮れの空の環境光（アンビエント・スカイライト）と、路地沿いのレトロな街灯、民家の窓や玄関から漏れる暖色の室内光、奥の車のヘッドライトといった人工照明との鮮やかな色温度コントラストを作り出してください。それらの空の色と街灯・窓の明かりが、濡れた路面と水たまりに長く伸びて映り込む美しいリフレクションとバウンスライトを表現してください。
+
+【カメラと体験設計】
+リアルな一人称視点の歩行体験としてプレイできるようにしてください。ボディカメラを装着して雨上がりの路地を歩き回っているような感覚を目指し、適切なアイレベル（目線の高さ）、歩行時の微細な揺れ（ヘッドボブ）、広角レンズ特有のパース感、露出の自動調整（Auto Exposure）、わずかなレンズ歪みやフィルムグレインなど、生々しく（グリッティで）実写映像に近いカメラワークとポストプロセスを実装してください。
+
+【開発ワークフローと品質基準】
+- 必要な参考画像を積極的に取得し、視覚理解ツールを活用してください。
+- コードを書くだけで終わらせず、実際にブラウザ上でシーンを起動・歩行し、複数の視点からスクリーンショットを撮影して視覚的に評価してください。スケール感の破綻、ライティングの白飛び・黒つぶれ、オブジェクトの浮き、CG特有の不自然さを検知し、リファレンスに近づくまで反復的に改善（ルックデブ）を行ってください。
+- サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・空と雲のシェーダー」「住宅街の建築シェル・路面と側溝」「電柱・電線・街灯・室外機・植木鉢・車両などの細部プロップ」「濡れたアスファルトや風化した壁のオリジナルテクスチャ・ラフネスマップ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。
+```
+
+</details>
+
+**좋은 점:** The author shares the full Japanese prompt; Astra built the scene in 33 minutes, with the plane and crows added afterwards.
+
+**작성자:** [@norio](https://x.com/norio) | **원본 게시물:** [원본 게시물](https://x.com/norio/status/2132064425373016086)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-087&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-087)**
+
+---
+
+### No. 88: Tokyo station platform that shifts between worlds, in Three.js
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-088.mp4"><img src="../../assets/posters/astra-088.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-088.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-088&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-088) · [데모 열기](https://norio.github.io/tokyo-platform/)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** A detailed station scene you can open in the browser, with the source code published.
+
+**작성자:** [@norio](https://x.com/norio) | **원본 게시물:** [원본 게시물](https://x.com/norio/status/2131837319884013804)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-088&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-088)**
+
+---
+
+### No. 89: Cloud Lab: research papers on light in clouds turned into a WebGL library
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-089.mp4"><img src="../../assets/posters/astra-089.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-089.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-089&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-089) · [데모 열기](https://cloud-lab-lovis.vercel.app)
+
+#### 프롬프트
+```text
+GPT-6.3-Astra, turn research papers on how clouds scatter light into a WebGL library you can fly through.
+```
+
+**좋은 점:** One sentence turned papers into a tool where you slice clouds, move the sun and fly through; live and open source.
+
+**작성자:** [@OdinLovis](https://x.com/OdinLovis) | **원본 게시물:** [원본 게시물](https://x.com/OdinLovis/status/2131825651758125216)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-089&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-089)**
+
+---
+
+### No. 90: Mont-Saint-Michel: a film you can step into and walk around
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-090.mp4"><img src="../../assets/posters/astra-090.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-090.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-090&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-090) · [데모 열기](https://mont-saint-michel.openai.chatgpt.site/)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** A Blender-rendered film hands over to a WebGL world mid-flight, so the viewer can leave the film and explore.
+
+**작성자:** [@romainhuet](https://x.com/romainhuet) | **원본 게시물:** [원본 게시물](https://x.com/romainhuet/status/2134115830837526898)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-090&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-090)**
+
+---
+
+### No. 91: Tree Lab: a tree growth simulator with roots under the soil
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-091.mp4"><img src="../../assets/posters/astra-091.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-091.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-091&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-091) · [데모 열기](https://patch.gg/blendi/tree-lab)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** Trees grow with the terrain and roots split around obstacles; open source and playable in the browser.
+
+**작성자:** [@BlendiByl](https://x.com/BlendiByl) | **원본 게시물:** [원본 게시물](https://x.com/BlendiByl/status/2133296032381595867)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-091&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-091)**
+
+---
+
+### No. 92: Singapore bus 106 simulator down Orchard Road to Marina Bay
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-092.mp4"><img src="../../assets/posters/astra-092.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-092.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-092&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-092) · [데모 열기](https://randstuffs.aldisf.com/sgbus106/)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** A real bus route with more than 200 modelled buildings; watch it on autopilot or drive it yourself.
+
+**작성자:** [@aldistefanusf](https://x.com/aldistefanusf) | **원본 게시물:** [원본 게시물](https://x.com/aldistefanusf/status/2136096331617989022)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-092&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-092)**
+
+---
+
+### No. 93: Breakline: a first-person 5v5 paintball game in the browser
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-093.mp4"><img src="../../assets/posters/astra-093.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-093.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-093&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-093) · [데모 열기](https://breakline-speedball.openai.chatgpt.site)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** Ten simulated players, a custom WebGPU renderer and about 800 sounds, playable from a link.
+
+**작성자:** [@jankrom123](https://x.com/jankrom123) | **원본 게시물:** [원본 게시물](https://x.com/jankrom123/status/2136607035428839619)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-093&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-093)**
+
+---
+
+### No. 94: Kiso Quay: a rainy Japanese cyberpunk street with no external assets
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-094.mp4"><img src="../../assets/posters/astra-094.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-094.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-094&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-094) · [데모 열기](https://tests.jazii.dev/tests/gpt-6-3-astra-kiso-quay/)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** Everything, including the rain sounds, was made in code in about an hour, and the lights are interactive.
+
+**작성자:** [@notjazii](https://x.com/notjazii) | **원본 게시물:** [원본 게시물](https://x.com/notjazii/status/2135769830024245738)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-094&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-094)**
 
 ---
 
