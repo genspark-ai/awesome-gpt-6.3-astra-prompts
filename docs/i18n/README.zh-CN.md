@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-94-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-100-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 94+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 100+ 条 |
 
 ## GPT-6.3 Astra 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **94** |
-| 最近更新 | 2026-12-27 00:26 UTC |
+| 本仓库提示词数 | **100** |
+| 最近更新 | 2026-12-27 02:21 UTC |
 
 ## 精选
 
@@ -2333,6 +2333,130 @@ _作者没有公开完整提示词，请看原帖。_
 **作者:** [@notjazii](https://x.com/notjazii) | **原帖:** [原帖](https://x.com/notjazii/status/2135769830024245738)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-094&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-094)**
+
+---
+
+### No. 95: Manhattan: an open-world city with 45,167 buildings and jobs to do
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-095.mp4"><img src="../../assets/posters/astra-095.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-095.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-095&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-095) · [打开在线演示](https://patch.gg/play/blendi/manhattan)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Drive a cab, deliver by bike or row in Central Park; it plays in a desktop browser and the source is open under MIT.
+
+**作者:** [@BlendiByl](https://x.com/BlendiByl) | **原帖:** [原帖](https://x.com/BlendiByl/status/2136870345030377703)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-095&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-095)**
+
+---
+
+### No. 96: 2 AM: a 20-second rain film from a custom C++/Metal renderer
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-096.mp4"><img src="../../assets/posters/astra-096.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-096.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-096&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-096)
+
+#### 提示词
+```text
+Can you render a 20-second film from the driver’s seat of a car parked outside a motel at 2am in a downpour? The neon sign is just a red blur through the windshield. The wipers sweep once and for a second I can read NO VACANCY. Then the letters melt back into the rain.
+
+Build your own GPU renderer in C++ or Rust. Spend six hours making the water and light look as real as possible. Give me the finished film as an MP4 with sound.
+```
+
+**好在哪:** A short, vivid prompt with a time budget; the author shares it in full along with how the rain was simulated.
+
+**作者:** [@haydenbleasel](https://x.com/haydenbleasel) | **原帖:** [原帖](https://x.com/haydenbleasel/status/2136885292489679076)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-096&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-096)**
+
+---
+
+### No. 97: How the Bay Works: six playable games about San Francisco jobs
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-097.mp4"><img src="../../assets/posters/astra-097.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-097.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-097&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-097) · [打开在线演示](https://howthebayworks.com)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Six small simulators, from a container crane to a cable car, that teach how real jobs work and open from one page.
+
+**作者:** [@snowmaker](https://x.com/snowmaker) | **原帖:** [原帖](https://x.com/snowmaker/status/2135866761631392004)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-097&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-097)**
+
+---
+
+### No. 98: Stormglass: a North Atlantic lighthouse in a storm, live in WebGPU
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-098.mp4"><img src="../../assets/posters/astra-098.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-098.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-098&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-098) · [打开在线演示](https://felixpy.com/vitrine/scenes/three-stormglass)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Built from one concept image; walk around or fly a drone through live waves, fog and a rotating lens, with source code.
+
+**作者:** [@gofelixpy](https://x.com/gofelixpy) | **原帖:** [原帖](https://x.com/gofelixpy/status/2133934620483711477)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-098&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-098)**
+
+---
+
+### No. 99: Could Napoleon see the Prussians? Waterloo sight lines rebuilt in 3D
+
+![research](https://img.shields.io/badge/-research-blue)
+
+#### 效果
+<a href="https://waterloo-sightlines.netlify.app/"><img src="../../assets/posters/astra-099.jpg" width="640"></a>
+
+[打开在线演示](https://waterloo-sightlines.netlify.app/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A historical argument tested by rebuilding the view from the terrain, published as an interactive page.
+
+**作者:** [@emollick](https://x.com/emollick) | **原帖:** [原帖](https://x.com/emollick/status/2136975538455531859)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-099&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-099)**
+
+---
+
+### No. 100: Northern Run: a dog sled ride under the northern lights in Three.js
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-100.mp4"><img src="../../assets/posters/astra-100.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-100.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-100&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-100) · [打开在线演示](https://starknightt.github.io/northern-run)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Made on a $20 plan with no images or 3D models; playable online, with the code and prompt on GitHub.
+
+**作者:** [@prasenx](https://x.com/prasenx) | **原帖:** [原帖](https://x.com/prasenx/status/2135018315307446691)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-100&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-100)**
 
 ---
 

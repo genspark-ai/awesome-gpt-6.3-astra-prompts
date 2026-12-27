@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-94-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-100-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 94+ 件 |
+| プロンプト数 | 上位 120 件 | 全 100+ 件 |
 
 ## GPT-6.3 Astra とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **94** |
-| 最終更新 | 2026-12-27 00:26 UTC |
+| このリポジトリのプロンプト数 | **100** |
+| 最終更新 | 2026-12-27 02:21 UTC |
 
 ## 注目
 
@@ -2333,6 +2333,130 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 **作者:** [@notjazii](https://x.com/notjazii) | **元投稿:** [元投稿](https://x.com/notjazii/status/2135769830024245738)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-094&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-094)**
+
+---
+
+### No. 95: Manhattan: an open-world city with 45,167 buildings and jobs to do
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-095.mp4"><img src="../../assets/posters/astra-095.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-095.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-095&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-095) · [デモを開く](https://patch.gg/play/blendi/manhattan)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** Drive a cab, deliver by bike or row in Central Park; it plays in a desktop browser and the source is open under MIT.
+
+**作者:** [@BlendiByl](https://x.com/BlendiByl) | **元投稿:** [元投稿](https://x.com/BlendiByl/status/2136870345030377703)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-095&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-095)**
+
+---
+
+### No. 96: 2 AM: a 20-second rain film from a custom C++/Metal renderer
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-096.mp4"><img src="../../assets/posters/astra-096.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-096.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-096&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-096)
+
+#### プロンプト
+```text
+Can you render a 20-second film from the driver’s seat of a car parked outside a motel at 2am in a downpour? The neon sign is just a red blur through the windshield. The wipers sweep once and for a second I can read NO VACANCY. Then the letters melt back into the rain.
+
+Build your own GPU renderer in C++ or Rust. Spend six hours making the water and light look as real as possible. Give me the finished film as an MP4 with sound.
+```
+
+**ここがいい:** A short, vivid prompt with a time budget; the author shares it in full along with how the rain was simulated.
+
+**作者:** [@haydenbleasel](https://x.com/haydenbleasel) | **元投稿:** [元投稿](https://x.com/haydenbleasel/status/2136885292489679076)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-096&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-096)**
+
+---
+
+### No. 97: How the Bay Works: six playable games about San Francisco jobs
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-097.mp4"><img src="../../assets/posters/astra-097.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-097.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-097&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-097) · [デモを開く](https://howthebayworks.com)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** Six small simulators, from a container crane to a cable car, that teach how real jobs work and open from one page.
+
+**作者:** [@snowmaker](https://x.com/snowmaker) | **元投稿:** [元投稿](https://x.com/snowmaker/status/2135866761631392004)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-097&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-097)**
+
+---
+
+### No. 98: Stormglass: a North Atlantic lighthouse in a storm, live in WebGPU
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-098.mp4"><img src="../../assets/posters/astra-098.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-098.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-098&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-098) · [デモを開く](https://felixpy.com/vitrine/scenes/three-stormglass)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** Built from one concept image; walk around or fly a drone through live waves, fog and a rotating lens, with source code.
+
+**作者:** [@gofelixpy](https://x.com/gofelixpy) | **元投稿:** [元投稿](https://x.com/gofelixpy/status/2133934620483711477)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-098&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-098)**
+
+---
+
+### No. 99: Could Napoleon see the Prussians? Waterloo sight lines rebuilt in 3D
+
+![research](https://img.shields.io/badge/-research-blue)
+
+#### 結果
+<a href="https://waterloo-sightlines.netlify.app/"><img src="../../assets/posters/astra-099.jpg" width="640"></a>
+
+[デモを開く](https://waterloo-sightlines.netlify.app/)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** A historical argument tested by rebuilding the view from the terrain, published as an interactive page.
+
+**作者:** [@emollick](https://x.com/emollick) | **元投稿:** [元投稿](https://x.com/emollick/status/2136975538455531859)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-099&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-099)**
+
+---
+
+### No. 100: Northern Run: a dog sled ride under the northern lights in Three.js
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-100.mp4"><img src="../../assets/posters/astra-100.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-100.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-100&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-100) · [デモを開く](https://starknightt.github.io/northern-run)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** Made on a $20 plan with no images or 3D models; playable online, with the code and prompt on GitHub.
+
+**作者:** [@prasenx](https://x.com/prasenx) | **元投稿:** [元投稿](https://x.com/prasenx/status/2135018315307446691)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-100&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-100)**
 
 ---
 
