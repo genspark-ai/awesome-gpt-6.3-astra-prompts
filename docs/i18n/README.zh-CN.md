@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-100-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-102-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 100+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 102+ 条 |
 
 ## GPT-6.3 Astra 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **100** |
-| 最近更新 | 2026-12-28 00:26 UTC |
+| 本仓库提示词数 | **102** |
+| 最近更新 | 2026-12-28 02:17 UTC |
 
 ## 精选
 
@@ -2457,6 +2457,66 @@ _作者没有公开完整提示词，请看原帖。_
 **作者:** [@prasenx](https://x.com/prasenx) | **原帖:** [原帖](https://x.com/prasenx/status/2135018315307446691)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-100&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-100)**
+
+---
+
+### No. 101: Shuto Edenfall: a cyberpunk open-world racing game from two prompts (62 min)
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-101.mp4"><img src="../../assets/posters/astra-101.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-101.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-101&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-101) · [打开在线演示](https://shuto-edenfall.tokengremlin.chatgpt.site/)
+
+#### 提示词
+<details><summary>Prompt 1:
+
+Build a photorealistic AAA open-world racing game inspired by Forza Horizon, using Blender, Three.js and WebGPU. Create a densely detailed Japanese metropolis with realistic architecture, animated crowds, dynamic traffic, Japanese storefronts, and fully modeled, drivab ...</summary>
+
+```text
+Prompt 1:
+
+Build a photorealistic AAA open-world racing game inspired by Forza Horizon, using Blender, Three.js and WebGPU. Create a densely detailed Japanese metropolis with realistic architecture, animated crowds, dynamic traffic, Japanese storefronts, and fully modeled, drivable sports cars. Implement realistic vehicle physics, drifting, suspension, collisions, engine audio, racing AI, dynamic weather, wet asphalt, physically accurate reflections, volumetric clouds, cinematic lighting, and rain particles. Include a smooth third-person chase camera, minimap, speedometer, racing objectives, and free-roam exploration. Prioritize breathtaking visual fidelity, immersive environmental detail, responsive controls, and smooth 60+ FPS performance. Build everything from scratch without external assets, and continuously test and refine until it looks and feels like a genuine AAA racing game.
+
+Prompt 2:
+
+Perform an extensive AAA-quality polishing pass. Replace every placeholder with highly detailed, custom-built Blender models, including vehicles, animated characters, buildings, and environmental props.
+
+Transform the world into a breathtaking dystopian cyberpunk metropolis where advanced technology merges seamlessly with lush nature. Introduce massive robotic dragons flying above the city, autonomous robots, wildlife, waterfalls, rivers, dense vegetation, and spectacular natural landscapes.
+
+Leverage the most sophisticated capabilities of Blender, Three.js, WebGPU, procedural generation, PBR materials, volumetric effects, advanced lighting, reflections, physics, and animation.
+
+Build everything from scratch without external assets. Take as much time as necessary, even several hours, continuously testing, iterating, and refining every detail. Prioritize photorealism, environmental density, immersion, cinematic visual fidelity, and smooth performance. Do not settle for shortcuts or unfinished placeholders.
+```
+
+</details>
+
+**好在哪:** Both prompts are shared in full and the 9.99 MB result is playable in the browser, with no external assets.
+
+**作者:** [@TokenGremlin](https://x.com/TokenGremlin) | **原帖:** [原帖](https://x.com/TokenGremlin/status/2132062028676112460)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-101&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-101)**
+
+---
+
+### No. 102: A family holiday plan as a scrollable Tahoe trip you can ski through
+
+![website](https://img.shields.io/badge/-website-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-102.mp4"><img src="../../assets/posters/astra-102.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-102.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102) · [打开在线演示](https://christmas.danizeres.chatgpt.site)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A personal website with a parallax journey and a playable ski run; the author explains how the work was split across agents.
+
+**作者:** [@danizeres](https://x.com/danizeres) | **原帖:** [原帖](https://x.com/danizeres/status/2137221516433711494)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102)**
 
 ---
 

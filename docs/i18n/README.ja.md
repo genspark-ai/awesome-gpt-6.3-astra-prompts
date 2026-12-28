@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-100-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-102-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 100+ 件 |
+| プロンプト数 | 上位 120 件 | 全 102+ 件 |
 
 ## GPT-6.3 Astra とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **100** |
-| 最終更新 | 2026-12-28 00:26 UTC |
+| このリポジトリのプロンプト数 | **102** |
+| 最終更新 | 2026-12-28 02:17 UTC |
 
 ## 注目
 
@@ -2457,6 +2457,66 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 **作者:** [@prasenx](https://x.com/prasenx) | **元投稿:** [元投稿](https://x.com/prasenx/status/2135018315307446691)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-100&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-100)**
+
+---
+
+### No. 101: Shuto Edenfall: a cyberpunk open-world racing game from two prompts (62 min)
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-101.mp4"><img src="../../assets/posters/astra-101.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-101.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-101&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-101) · [デモを開く](https://shuto-edenfall.tokengremlin.chatgpt.site/)
+
+#### プロンプト
+<details><summary>Prompt 1:
+
+Build a photorealistic AAA open-world racing game inspired by Forza Horizon, using Blender, Three.js and WebGPU. Create a densely detailed Japanese metropolis with realistic architecture, animated crowds, dynamic traffic, Japanese storefronts, and fully modeled, drivab ...</summary>
+
+```text
+Prompt 1:
+
+Build a photorealistic AAA open-world racing game inspired by Forza Horizon, using Blender, Three.js and WebGPU. Create a densely detailed Japanese metropolis with realistic architecture, animated crowds, dynamic traffic, Japanese storefronts, and fully modeled, drivable sports cars. Implement realistic vehicle physics, drifting, suspension, collisions, engine audio, racing AI, dynamic weather, wet asphalt, physically accurate reflections, volumetric clouds, cinematic lighting, and rain particles. Include a smooth third-person chase camera, minimap, speedometer, racing objectives, and free-roam exploration. Prioritize breathtaking visual fidelity, immersive environmental detail, responsive controls, and smooth 60+ FPS performance. Build everything from scratch without external assets, and continuously test and refine until it looks and feels like a genuine AAA racing game.
+
+Prompt 2:
+
+Perform an extensive AAA-quality polishing pass. Replace every placeholder with highly detailed, custom-built Blender models, including vehicles, animated characters, buildings, and environmental props.
+
+Transform the world into a breathtaking dystopian cyberpunk metropolis where advanced technology merges seamlessly with lush nature. Introduce massive robotic dragons flying above the city, autonomous robots, wildlife, waterfalls, rivers, dense vegetation, and spectacular natural landscapes.
+
+Leverage the most sophisticated capabilities of Blender, Three.js, WebGPU, procedural generation, PBR materials, volumetric effects, advanced lighting, reflections, physics, and animation.
+
+Build everything from scratch without external assets. Take as much time as necessary, even several hours, continuously testing, iterating, and refining every detail. Prioritize photorealism, environmental density, immersion, cinematic visual fidelity, and smooth performance. Do not settle for shortcuts or unfinished placeholders.
+```
+
+</details>
+
+**ここがいい:** Both prompts are shared in full and the 9.99 MB result is playable in the browser, with no external assets.
+
+**作者:** [@TokenGremlin](https://x.com/TokenGremlin) | **元投稿:** [元投稿](https://x.com/TokenGremlin/status/2132062028676112460)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-101&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-101)**
+
+---
+
+### No. 102: A family holiday plan as a scrollable Tahoe trip you can ski through
+
+![website](https://img.shields.io/badge/-website-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-102.mp4"><img src="../../assets/posters/astra-102.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-102.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102) · [デモを開く](https://christmas.danizeres.chatgpt.site)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** A personal website with a parallax journey and a playable ski run; the author explains how the work was split across agents.
+
+**作者:** [@danizeres](https://x.com/danizeres) | **元投稿:** [元投稿](https://x.com/danizeres/status/2137221516433711494)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102)**
 
 ---
 
