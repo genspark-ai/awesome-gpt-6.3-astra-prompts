@@ -1453,5 +1453,35 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2135015693951361024/vid/avc1/1920x1080/OjELwyzkx_d_DqSG.mp4?tag=29",
   "local_poster": "assets/posters/astra-100.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135015693951361024/img/0F0aNRwdUFyP3r-R.jpg"
+ },
+ {
+  "id": "astra-101",
+  "title": "Shuto Edenfall: a cyberpunk open-world racing game from two prompts (62 min)",
+  "category": "game",
+  "prompt": "Prompt 1:\n\nBuild a photorealistic AAA open-world racing game inspired by Forza Horizon, using Blender, Three.js and WebGPU. Create a densely detailed Japanese metropolis with realistic architecture, animated crowds, dynamic traffic, Japanese storefronts, and fully modeled, drivable sports cars. Implement realistic vehicle physics, drifting, suspension, collisions, engine audio, racing AI, dynamic weather, wet asphalt, physically accurate reflections, volumetric clouds, cinematic lighting, and rain particles. Include a smooth third-person chase camera, minimap, speedometer, racing objectives, and free-roam exploration. Prioritize breathtaking visual fidelity, immersive environmental detail, responsive controls, and smooth 60+ FPS performance. Build everything from scratch without external assets, and continuously test and refine until it looks and feels like a genuine AAA racing game.\n\nPrompt 2:\n\nPerform an extensive AAA-quality polishing pass. Replace every placeholder with highly detailed, custom-built Blender models, including vehicles, animated characters, buildings, and environmental props.\n\nTransform the world into a breathtaking dystopian cyberpunk metropolis where advanced technology merges seamlessly with lush nature. Introduce massive robotic dragons flying above the city, autonomous robots, wildlife, waterfalls, rivers, dense vegetation, and spectacular natural landscapes.\n\nLeverage the most sophisticated capabilities of Blender, Three.js, WebGPU, procedural generation, PBR materials, volumetric effects, advanced lighting, reflections, physics, and animation.\n\nBuild everything from scratch without external assets. Take as much time as necessary, even several hours, continuously testing, iterating, and refining every detail. Prioritize photorealism, environmental density, immersion, cinematic visual fidelity, and smooth performance. Do not settle for shortcuts or unfinished placeholders.",
+  "author": "@TokenGremlin",
+  "source_url": "https://x.com/TokenGremlin/status/2132062028676112460",
+  "why": "Both prompts are shared in full and the 9.99 MB result is playable in the browser, with no external assets.",
+  "featured": false,
+  "demo_url": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+  "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-101.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4?tag=29",
+  "local_poster": "assets/posters/astra-101.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg"
+ },
+ {
+  "id": "astra-102",
+  "title": "A family holiday plan as a scrollable Tahoe trip you can ski through",
+  "category": "website",
+  "prompt": null,
+  "author": "@danizeres",
+  "source_url": "https://x.com/danizeres/status/2137221516433711494",
+  "why": "A personal website with a parallax journey and a playable ski run; the author explains how the work was split across agents.",
+  "featured": false,
+  "demo_url": "https://christmas.danizeres.chatgpt.site",
+  "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-102.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2137221460854996992/vid/avc1/1920x1080/e5DFU-Lzklxxqlrd.mp4?tag=16",
+  "local_poster": "assets/posters/astra-102.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137221460854996992/img/TBR01Se-hgIkZpCS.jpg"
  }
 ]
