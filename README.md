@@ -48,7 +48,7 @@
 | | |
 |---|---|
 | Prompts in this repo | **107** |
-| Last updated | 2026-12-29 20:10 UTC |
+| Last updated | 2026-12-29 23:11 UTC |
 
 ## Featured
 
@@ -897,9 +897,9 @@ _The author did not publish the full prompt. See the source post._
 #### Prompt
 _The author did not publish the full prompt. See the source post._
 
-**Why it works:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12).
+**Why it works:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12). Original post deleted; link is the Web Archive snapshot.
 
-**Author:** [@0x00B1](https://x.com/0x00B1) | **Source:** [Source](https://x.com/0x00B1/status/2131492760255369600)
+**Author:** [@0x00B1](https://x.com/0x00B1) | **Source:** [Source](https://web.archive.org/web/20261211205409/https://twitter.com/0x00B1/status/2131492760255369600)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-036&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-036)**
 
@@ -932,7 +932,7 @@ _The author did not publish the full prompt. See the source post._
 #### Result
 <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4"><img src="assets/posters/astra-038.jpg" width="640"></a>
 
-[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [Open the live demo](https://nayuengin.github.io/nano-banana-parallax-demo-astra/)
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [Open the live demo](https://nayuengin.github.io/mosslight/)
 
 #### Prompt
 _The author did not publish the full prompt. See the source post._
@@ -1070,6 +1070,8 @@ _The author did not publish the full prompt. See the source post._
 ![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
 
 #### Result
+<a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/"><img src="assets/posters/astra-046.jpg" width="640"></a>
+
 [Open the live demo](https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/)
 
 #### Prompt
@@ -1090,6 +1092,8 @@ output a ThreeJS 3D cartoony/comics-like planet, with vibrant life on it: clouds
 ![game](https://img.shields.io/badge/-game-blue)
 
 #### Result
+<a href="https://youtu.be/YKcLk_Ly9E4"><img src="assets/posters/astra-047.jpg" width="640"></a>
+
 [Download the clip](https://youtu.be/YKcLk_Ly9E4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-047) · [Open the live demo](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html)
 
 #### Prompt
@@ -1108,6 +1112,8 @@ _The author did not publish the full prompt. See the source post._
 ![code-video](https://img.shields.io/badge/-code--video-blue)
 
 #### Result
+<a href="https://www.signalandnoise.email/projects/geb-astra/"><img src="assets/posters/astra-048.jpg" width="640"></a>
+
 [Download the clip](https://www.signalandnoise.email/projects/geb-astra/) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-048) · [Open the live demo](https://www.signalandnoise.email/projects/geb-astra/companion/)
 
 #### Prompt
@@ -1126,6 +1132,8 @@ _The author did not publish the full prompt. See the source post._
 ![website](https://img.shields.io/badge/-website-blue)
 
 #### Result
+<a href="https://pocket.openai.chatgpt.site/"><img src="assets/posters/astra-049.jpg" width="640"></a>
+
 [Open the live demo](https://pocket.openai.chatgpt.site/)
 
 #### Prompt

@@ -493,10 +493,10 @@
   "category": "svg-creative",
   "prompt": null,
   "author": "@0x00B1",
-  "source_url": "https://x.com/0x00B1/status/2131492760255369600",
+  "source_url": "https://web.archive.org/web/20261211205409/https://twitter.com/0x00B1/status/2131492760255369600",
   "demo_url": null,
   "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-036.mp4",
-  "why": "Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12).",
+  "why": "Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12). Original post deleted; link is the Web Archive snapshot.",
   "featured": false,
   "local_poster": "assets/posters/astra-036.jpg",
   "source_video_url": "https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4?tag=29"
@@ -522,7 +522,7 @@
   "prompt": null,
   "author": "@nayuengin",
   "source_url": "https://x.com/nayuengin/status/2131488846974210187",
-  "demo_url": "https://nayuengin.github.io/nano-banana-parallax-demo-astra/",
+  "demo_url": "https://nayuengin.github.io/mosslight/",
   "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4",
   "why": "Website artifact combining image-model assets with Astra-built parallax code. Views: 17,154 (fxtwitter, 2026-12-12).",
   "featured": false,
@@ -637,7 +637,8 @@
   "demo_url": "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/",
   "video_url": null,
   "why": "Controlled benchmark: same sealed prompt across models, 4/4 finished, avg 12 min / $2.99; playable outputs side by side. r/OpenAI 251 pts.",
-  "featured": false
+  "featured": false,
+  "local_poster": "assets/posters/astra-046.jpg"
  },
  {
   "id": "astra-047",
@@ -649,7 +650,8 @@
   "demo_url": "https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html",
   "video_url": "https://youtu.be/YKcLk_Ly9E4",
   "why": "Image-only input -> invented character/backstory -> large playable game; funny, shareable concept. Via OpenRouter API.",
-  "featured": false
+  "featured": false,
+  "local_poster": "assets/posters/astra-047.jpg"
  },
  {
   "id": "astra-048",
@@ -661,7 +663,8 @@
   "demo_url": "https://www.signalandnoise.email/projects/geb-astra/companion/",
   "video_url": "https://www.signalandnoise.email/projects/geb-astra/",
   "why": "Fully documented single-shot build: max effort, $10.12, 38m, 120 turns, 43 QA frames, 11,460 frames via canvas->FFmpeg, TTS + procedural score; head-to-head with Gemini.",
-  "featured": false
+  "featured": false,
+  "local_poster": "assets/posters/astra-048.jpg"
  },
  {
   "id": "astra-049",
@@ -673,7 +676,8 @@
   "demo_url": "https://pocket.openai.chatgpt.site/",
   "video_url": null,
   "why": "Official frontend showcase; demo live. Attribution per BeatAPI record (official blog carousel), not re-read on the blog text I crawled.",
-  "featured": false
+  "featured": false,
+  "local_poster": "assets/posters/astra-049.jpg"
  },
  {
   "id": "astra-050",

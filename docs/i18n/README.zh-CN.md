@@ -48,7 +48,7 @@
 | | |
 |---|---|
 | 本仓库提示词数 | **107** |
-| 最近更新 | 2026-12-29 20:10 UTC |
+| 最近更新 | 2026-12-29 23:11 UTC |
 
 ## 精选
 
@@ -897,9 +897,9 @@ _作者没有公开完整提示词，请看原帖。_
 #### 提示词
 _作者没有公开完整提示词，请看原帖。_
 
-**好在哪:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12).
+**好在哪:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12). Original post deleted; link is the Web Archive snapshot.
 
-**作者:** [@0x00B1](https://x.com/0x00B1) | **原帖:** [原帖](https://x.com/0x00B1/status/2131492760255369600)
+**作者:** [@0x00B1](https://x.com/0x00B1) | **原帖:** [原帖](https://web.archive.org/web/20261211205409/https://twitter.com/0x00B1/status/2131492760255369600)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-036&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-036)**
 
@@ -932,7 +932,7 @@ _作者没有公开完整提示词，请看原帖。_
 #### 效果
 <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4"><img src="../../assets/posters/astra-038.jpg" width="640"></a>
 
-[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [打开在线演示](https://nayuengin.github.io/nano-banana-parallax-demo-astra/)
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [打开在线演示](https://nayuengin.github.io/mosslight/)
 
 #### 提示词
 _作者没有公开完整提示词，请看原帖。_
@@ -1070,6 +1070,8 @@ _作者没有公开完整提示词，请看原帖。_
 ![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
 
 #### 效果
+<a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/"><img src="../../assets/posters/astra-046.jpg" width="640"></a>
+
 [打开在线演示](https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/)
 
 #### 提示词
@@ -1090,6 +1092,8 @@ output a ThreeJS 3D cartoony/comics-like planet, with vibrant life on it: clouds
 ![game](https://img.shields.io/badge/-game-blue)
 
 #### 效果
+<a href="https://youtu.be/YKcLk_Ly9E4"><img src="../../assets/posters/astra-047.jpg" width="640"></a>
+
 [下载视频](https://youtu.be/YKcLk_Ly9E4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-047) · [打开在线演示](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html)
 
 #### 提示词
@@ -1108,6 +1112,8 @@ _作者没有公开完整提示词，请看原帖。_
 ![code-video](https://img.shields.io/badge/-code--video-blue)
 
 #### 效果
+<a href="https://www.signalandnoise.email/projects/geb-astra/"><img src="../../assets/posters/astra-048.jpg" width="640"></a>
+
 [下载视频](https://www.signalandnoise.email/projects/geb-astra/) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-048) · [打开在线演示](https://www.signalandnoise.email/projects/geb-astra/companion/)
 
 #### 提示词
@@ -1126,6 +1132,8 @@ _作者没有公开完整提示词，请看原帖。_
 ![website](https://img.shields.io/badge/-website-blue)
 
 #### 效果
+<a href="https://pocket.openai.chatgpt.site/"><img src="../../assets/posters/astra-049.jpg" width="640"></a>
+
 [打开在线演示](https://pocket.openai.chatgpt.site/)
 
 #### 提示词
