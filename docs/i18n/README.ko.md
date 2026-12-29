@@ -48,7 +48,7 @@
 | | |
 |---|---|
 | 이 저장소의 프롬프트 수 | **107** |
-| 마지막 업데이트 | 2026-12-29 20:10 UTC |
+| 마지막 업데이트 | 2026-12-29 23:11 UTC |
 
 ## 추천
 
@@ -897,9 +897,9 @@ _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시
 #### 프롬프트
 _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
 
-**좋은 점:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12).
+**좋은 점:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12). Original post deleted; link is the Web Archive snapshot.
 
-**작성자:** [@0x00B1](https://x.com/0x00B1) | **원본 게시물:** [원본 게시물](https://x.com/0x00B1/status/2131492760255369600)
+**작성자:** [@0x00B1](https://x.com/0x00B1) | **원본 게시물:** [원본 게시물](https://web.archive.org/web/20261211205409/https://twitter.com/0x00B1/status/2131492760255369600)
 
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-036&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-036)**
 
@@ -932,7 +932,7 @@ _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시
 #### 결과
 <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4"><img src="../../assets/posters/astra-038.jpg" width="640"></a>
 
-[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [데모 열기](https://nayuengin.github.io/nano-banana-parallax-demo-astra/)
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [데모 열기](https://nayuengin.github.io/mosslight/)
 
 #### 프롬프트
 _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
@@ -1070,6 +1070,8 @@ _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시
 ![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
 
 #### 결과
+<a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/"><img src="../../assets/posters/astra-046.jpg" width="640"></a>
+
 [데모 열기](https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/)
 
 #### 프롬프트
@@ -1090,6 +1092,8 @@ output a ThreeJS 3D cartoony/comics-like planet, with vibrant life on it: clouds
 ![game](https://img.shields.io/badge/-game-blue)
 
 #### 결과
+<a href="https://youtu.be/YKcLk_Ly9E4"><img src="../../assets/posters/astra-047.jpg" width="640"></a>
+
 [영상 다운로드](https://youtu.be/YKcLk_Ly9E4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-047) · [데모 열기](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html)
 
 #### 프롬프트
@@ -1108,6 +1112,8 @@ _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시
 ![code-video](https://img.shields.io/badge/-code--video-blue)
 
 #### 결과
+<a href="https://www.signalandnoise.email/projects/geb-astra/"><img src="../../assets/posters/astra-048.jpg" width="640"></a>
+
 [영상 다운로드](https://www.signalandnoise.email/projects/geb-astra/) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-048) · [데모 열기](https://www.signalandnoise.email/projects/geb-astra/companion/)
 
 #### 프롬프트
@@ -1126,6 +1132,8 @@ _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시
 ![website](https://img.shields.io/badge/-website-blue)
 
 #### 결과
+<a href="https://pocket.openai.chatgpt.site/"><img src="../../assets/posters/astra-049.jpg" width="640"></a>
+
 [데모 열기](https://pocket.openai.chatgpt.site/)
 
 #### 프롬프트

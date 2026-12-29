@@ -48,7 +48,7 @@
 | | |
 |---|---|
 | このリポジトリのプロンプト数 | **107** |
-| 最終更新 | 2026-12-29 20:10 UTC |
+| 最終更新 | 2026-12-29 23:11 UTC |
 
 ## 注目
 
@@ -897,9 +897,9 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 #### プロンプト
 _作者はプロンプト全文を公開していません。元投稿をご覧ください。_
 
-**ここがいい:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12).
+**ここがいい:** Demoscene-style visual from assembly -- extreme-constraint creative coding (290K views). Views: 290,249 (fxtwitter, 2026-12-12). Original post deleted; link is the Web Archive snapshot.
 
-**作者:** [@0x00B1](https://x.com/0x00B1) | **元投稿:** [元投稿](https://x.com/0x00B1/status/2131492760255369600)
+**作者:** [@0x00B1](https://x.com/0x00B1) | **元投稿:** [元投稿](https://web.archive.org/web/20261211205409/https://twitter.com/0x00B1/status/2131492760255369600)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-036&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-036)**
 
@@ -932,7 +932,7 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 #### 結果
 <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4"><img src="../../assets/posters/astra-038.jpg" width="640"></a>
 
-[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [デモを開く](https://nayuengin.github.io/nano-banana-parallax-demo-astra/)
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-038.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-038&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-038) · [デモを開く](https://nayuengin.github.io/mosslight/)
 
 #### プロンプト
 _作者はプロンプト全文を公開していません。元投稿をご覧ください。_
@@ -1070,6 +1070,8 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 ![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
 
 #### 結果
+<a href="https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/"><img src="../../assets/posters/astra-046.jpg" width="640"></a>
+
 [デモを開く](https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/)
 
 #### プロンプト
@@ -1090,6 +1092,8 @@ output a ThreeJS 3D cartoony/comics-like planet, with vibrant life on it: clouds
 ![game](https://img.shields.io/badge/-game-blue)
 
 #### 結果
+<a href="https://youtu.be/YKcLk_Ly9E4"><img src="../../assets/posters/astra-047.jpg" width="640"></a>
+
 [動画をダウンロード](https://youtu.be/YKcLk_Ly9E4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-047) · [デモを開く](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html)
 
 #### プロンプト
@@ -1108,6 +1112,8 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 ![code-video](https://img.shields.io/badge/-code--video-blue)
 
 #### 結果
+<a href="https://www.signalandnoise.email/projects/geb-astra/"><img src="../../assets/posters/astra-048.jpg" width="640"></a>
+
 [動画をダウンロード](https://www.signalandnoise.email/projects/geb-astra/) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-048) · [デモを開く](https://www.signalandnoise.email/projects/geb-astra/companion/)
 
 #### プロンプト
@@ -1126,6 +1132,8 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 ![website](https://img.shields.io/badge/-website-blue)
 
 #### 結果
+<a href="https://pocket.openai.chatgpt.site/"><img src="../../assets/posters/astra-049.jpg" width="640"></a>
+
 [デモを開く](https://pocket.openai.chatgpt.site/)
 
 #### プロンプト
