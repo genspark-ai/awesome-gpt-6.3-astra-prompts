@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-103-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-107-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 103+ |
+| All prompts | Top 120 | All 107+ |
 
 ## What is GPT-6.3 Astra?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **103** |
-| Last updated | 2026-12-29 02:06 UTC |
+| Prompts in this repo | **107** |
+| Last updated | 2026-12-29 02:21 UTC |
 
 ## Featured
 
@@ -2541,6 +2541,96 @@ You have 40mins to generate, in three js, the most photorealistic scene you poss
 **Author:** [@RezAIT00](https://x.com/RezAIT00) | **Source:** [Source](https://x.com/RezAIT00/status/2137700734246461837)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)**
+
+---
+
+### No. 104: A mechanical watch simulated gear by gear in the browser
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-104.mp4"><img src="assets/posters/astra-104.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-104.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-104&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-104) · [Open the live demo](https://huggingface.co/spaces/lvwerra/mechanical-watch)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** Every gear and spring is simulated, not animated, and you can open it in X-ray, exploded and slice views.
+
+**Author:** [@lvwerra](https://x.com/lvwerra) | **Source:** [Source](https://x.com/lvwerra/status/2137210752263963015)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-104&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-104)**
+
+---
+
+### No. 105: Where Heaven Rests: one painting as 1.25 million live Gaussian splats
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-105.mp4"><img src="assets/posters/astra-105.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-105.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-105&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-105) · [Open the live demo](https://felixpy.com/vitrine/scenes/three-tableaux?work=where-heaven-rests)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** One still image becomes a scene you can look around in, with ripples on the pool; the live page and the code are both public.
+
+**Author:** [@gofelixpy](https://x.com/gofelixpy) | **Source:** [Source](https://x.com/gofelixpy/status/2137097647156515239)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-105&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-105)**
+
+---
+
+### No. 106: Iron Seraph: a cinematic mech combat game in the browser
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-106.mp4"><img src="assets/posters/astra-106.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-106.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-106&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-106) · [Open the live demo](https://patch.gg/play/eth/iron-seraph)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** A full mech combat game with sea, sky and city stages that you can play in the browser.
+
+**Author:** [@a12_wiz](https://x.com/a12_wiz) | **Source:** [Source](https://x.com/a12_wiz/status/2137577838794477964)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-106&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-106)**
+
+---
+
+### No. 107: Turn any image into a moving halftone illustration with code
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-107.mp4"><img src="assets/posters/astra-107.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-107.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-107&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-107)
+
+#### Prompt
+```text
+Turn this image or images into a 10s cinematic animation using code. Hold the original for 2s, gradually transform it into colour halftone art using 4×4 Bayer dithering over 3s, then bring the artwork to life for 5s.
+
+Preserve the original composition, colours and intricate details. Use a fixed grid of 181 dots across, rich shadows, crisp highlights and subtle vintage print texture.
+
+Animate the actual subject with natural, layered, physically believable movements specific to the image. Create a seamless five-second motion loop.
+
+No generic zooms, artificial effects or static filters. Make it feel like a living illustration.
+
+Export in the respective aspect ratio, 1080×2160, 60fps, high-quality MP4.
+```
+
+**Why it works:** One reusable prompt turns a still image into a 10-second dithered animation with no video model.
+
+**Author:** [@pradeepXkapoor](https://x.com/pradeepXkapoor) | **Source:** [Source](https://x.com/pradeepXkapoor/status/2136707515169784315)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-107&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-107)**
 
 ---
 

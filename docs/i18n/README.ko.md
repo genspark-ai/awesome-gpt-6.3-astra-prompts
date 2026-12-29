@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-103-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-107-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 둘러보기 | 목록 | 필터가 있는 갤러리 |
 | 프롬프트 실행 | 복사해서 붙여넣기 | 클릭 한 번, 자동 입력 |
 | 수정·리믹스 | - | 한 줄만 바꿔 다시 생성 |
-| 전체 프롬프트 | 상위 120개 | 전체 103+개 |
+| 전체 프롬프트 | 상위 120개 | 전체 107+개 |
 
 ## GPT-6.3 Astra란?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **103** |
-| 마지막 업데이트 | 2026-12-29 02:06 UTC |
+| 이 저장소의 프롬프트 수 | **107** |
+| 마지막 업데이트 | 2026-12-29 02:21 UTC |
 
 ## 추천
 
@@ -2541,6 +2541,96 @@ You have 40mins to generate, in three js, the most photorealistic scene you poss
 **작성자:** [@RezAIT00](https://x.com/RezAIT00) | **원본 게시물:** [원본 게시물](https://x.com/RezAIT00/status/2137700734246461837)
 
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)**
+
+---
+
+### No. 104: A mechanical watch simulated gear by gear in the browser
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-104.mp4"><img src="../../assets/posters/astra-104.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-104.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-104&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-104) · [데모 열기](https://huggingface.co/spaces/lvwerra/mechanical-watch)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** Every gear and spring is simulated, not animated, and you can open it in X-ray, exploded and slice views.
+
+**작성자:** [@lvwerra](https://x.com/lvwerra) | **원본 게시물:** [원본 게시물](https://x.com/lvwerra/status/2137210752263963015)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-104&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-104)**
+
+---
+
+### No. 105: Where Heaven Rests: one painting as 1.25 million live Gaussian splats
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-105.mp4"><img src="../../assets/posters/astra-105.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-105.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-105&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-105) · [데모 열기](https://felixpy.com/vitrine/scenes/three-tableaux?work=where-heaven-rests)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** One still image becomes a scene you can look around in, with ripples on the pool; the live page and the code are both public.
+
+**작성자:** [@gofelixpy](https://x.com/gofelixpy) | **원본 게시물:** [원본 게시물](https://x.com/gofelixpy/status/2137097647156515239)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-105&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-105)**
+
+---
+
+### No. 106: Iron Seraph: a cinematic mech combat game in the browser
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-106.mp4"><img src="../../assets/posters/astra-106.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-106.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-106&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-106) · [데모 열기](https://patch.gg/play/eth/iron-seraph)
+
+#### 프롬프트
+_작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요._
+
+**좋은 점:** A full mech combat game with sea, sky and city stages that you can play in the browser.
+
+**작성자:** [@a12_wiz](https://x.com/a12_wiz) | **원본 게시물:** [원본 게시물](https://x.com/a12_wiz/status/2137577838794477964)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-106&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-106)**
+
+---
+
+### No. 107: Turn any image into a moving halftone illustration with code
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-107.mp4"><img src="../../assets/posters/astra-107.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-107.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-107&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-107)
+
+#### 프롬프트
+```text
+Turn this image or images into a 10s cinematic animation using code. Hold the original for 2s, gradually transform it into colour halftone art using 4×4 Bayer dithering over 3s, then bring the artwork to life for 5s.
+
+Preserve the original composition, colours and intricate details. Use a fixed grid of 181 dots across, rich shadows, crisp highlights and subtle vintage print texture.
+
+Animate the actual subject with natural, layered, physically believable movements specific to the image. Create a seamless five-second motion loop.
+
+No generic zooms, artificial effects or static filters. Make it feel like a living illustration.
+
+Export in the respective aspect ratio, 1080×2160, 60fps, high-quality MP4.
+```
+
+**좋은 점:** One reusable prompt turns a still image into a 10-second dithered animation with no video model.
+
+**작성자:** [@pradeepXkapoor](https://x.com/pradeepXkapoor) | **원본 게시물:** [원본 게시물](https://x.com/pradeepXkapoor/status/2136707515169784315)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-107&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-107)**
 
 ---
 

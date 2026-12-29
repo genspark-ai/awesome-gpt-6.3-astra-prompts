@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-103-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-107-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 103+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 107+ 条 |
 
 ## GPT-6.3 Astra 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **103** |
-| 最近更新 | 2026-12-29 02:06 UTC |
+| 本仓库提示词数 | **107** |
+| 最近更新 | 2026-12-29 02:21 UTC |
 
 ## 精选
 
@@ -2541,6 +2541,96 @@ You have 40mins to generate, in three js, the most photorealistic scene you poss
 **作者:** [@RezAIT00](https://x.com/RezAIT00) | **原帖:** [原帖](https://x.com/RezAIT00/status/2137700734246461837)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)**
+
+---
+
+### No. 104: A mechanical watch simulated gear by gear in the browser
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-104.mp4"><img src="../../assets/posters/astra-104.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-104.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-104&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-104) · [打开在线演示](https://huggingface.co/spaces/lvwerra/mechanical-watch)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Every gear and spring is simulated, not animated, and you can open it in X-ray, exploded and slice views.
+
+**作者:** [@lvwerra](https://x.com/lvwerra) | **原帖:** [原帖](https://x.com/lvwerra/status/2137210752263963015)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-104&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-104)**
+
+---
+
+### No. 105: Where Heaven Rests: one painting as 1.25 million live Gaussian splats
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-105.mp4"><img src="../../assets/posters/astra-105.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-105.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-105&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-105) · [打开在线演示](https://felixpy.com/vitrine/scenes/three-tableaux?work=where-heaven-rests)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** One still image becomes a scene you can look around in, with ripples on the pool; the live page and the code are both public.
+
+**作者:** [@gofelixpy](https://x.com/gofelixpy) | **原帖:** [原帖](https://x.com/gofelixpy/status/2137097647156515239)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-105&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-105)**
+
+---
+
+### No. 106: Iron Seraph: a cinematic mech combat game in the browser
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-106.mp4"><img src="../../assets/posters/astra-106.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-106.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-106&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-106) · [打开在线演示](https://patch.gg/play/eth/iron-seraph)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A full mech combat game with sea, sky and city stages that you can play in the browser.
+
+**作者:** [@a12_wiz](https://x.com/a12_wiz) | **原帖:** [原帖](https://x.com/a12_wiz/status/2137577838794477964)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-106&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-106)**
+
+---
+
+### No. 107: Turn any image into a moving halftone illustration with code
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-107.mp4"><img src="../../assets/posters/astra-107.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-107.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-107&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-107)
+
+#### 提示词
+```text
+Turn this image or images into a 10s cinematic animation using code. Hold the original for 2s, gradually transform it into colour halftone art using 4×4 Bayer dithering over 3s, then bring the artwork to life for 5s.
+
+Preserve the original composition, colours and intricate details. Use a fixed grid of 181 dots across, rich shadows, crisp highlights and subtle vintage print texture.
+
+Animate the actual subject with natural, layered, physically believable movements specific to the image. Create a seamless five-second motion loop.
+
+No generic zooms, artificial effects or static filters. Make it feel like a living illustration.
+
+Export in the respective aspect ratio, 1080×2160, 60fps, high-quality MP4.
+```
+
+**好在哪:** One reusable prompt turns a still image into a 10-second dithered animation with no video model.
+
+**作者:** [@pradeepXkapoor](https://x.com/pradeepXkapoor) | **原帖:** [原帖](https://x.com/pradeepXkapoor/status/2136707515169784315)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-107&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-107)**
 
 ---
 
