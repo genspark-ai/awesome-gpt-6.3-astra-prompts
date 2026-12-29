@@ -1483,5 +1483,20 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2137221460854996992/vid/avc1/1920x1080/e5DFU-Lzklxxqlrd.mp4?tag=16",
   "local_poster": "assets/posters/astra-102.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137221460854996992/img/TBR01Se-hgIkZpCS.jpg"
+ },
+ {
+  "id": "astra-103",
+  "title": "Photorealistic pond with a dragonfly in three.js",
+  "category": "3d-scene",
+  "prompt": "Spawn 20 Astra 6.3 agents all on fast\n\nYou have 40mins to generate, in three js, the most photorealistic scene you possibly can. Think about all the little details, the lighting, everything, the water, nature, insects, reflections everything. Study real videos. It needs to look so real that someone say “what the f*** that’s not a video?” Go.",
+  "author": "@RezAIT00",
+  "source_url": "https://x.com/RezAIT00/status/2137700734246461837",
+  "why": "A close-to-photo pond with lily pads, water reflections and a dragonfly, asked for with one short prompt and 20 parallel agents.",
+  "featured": false,
+  "demo_url": null,
+  "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2137700363780177920/vid/avc1/3840x2160/26Is8ndUdq0ayGAc.mp4?tag=29",
+  "local_poster": "assets/posters/astra-103.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137700363780177920/img/fLaA1gnAUt6Aev3F.jpg"
  }
 ]
