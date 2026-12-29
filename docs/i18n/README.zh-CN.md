@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-102-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-103-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 102+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 103+ 条 |
 
 ## GPT-6.3 Astra 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **102** |
-| 最近更新 | 2026-12-29 00:28 UTC |
+| 本仓库提示词数 | **103** |
+| 最近更新 | 2026-12-29 02:06 UTC |
 
 ## 精选
 
@@ -2517,6 +2517,30 @@ _作者没有公开完整提示词，请看原帖。_
 **作者:** [@danizeres](https://x.com/danizeres) | **原帖:** [原帖](https://x.com/danizeres/status/2137221516433711494)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102)**
+
+---
+
+### No. 103: Photorealistic pond with a dragonfly in three.js
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4"><img src="../../assets/posters/astra-103.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)
+
+#### 提示词
+```text
+Spawn 20 Astra 6.3 agents all on fast
+
+You have 40mins to generate, in three js, the most photorealistic scene you possibly can. Think about all the little details, the lighting, everything, the water, nature, insects, reflections everything. Study real videos. It needs to look so real that someone say “what the f*** that’s not a video?” Go.
+```
+
+**好在哪:** A close-to-photo pond with lily pads, water reflections and a dragonfly, asked for with one short prompt and 20 parallel agents.
+
+**作者:** [@RezAIT00](https://x.com/RezAIT00) | **原帖:** [原帖](https://x.com/RezAIT00/status/2137700734246461837)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)**
 
 ---
 

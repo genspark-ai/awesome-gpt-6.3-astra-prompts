@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-102-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-103-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 102+ |
+| All prompts | Top 120 | All 103+ |
 
 ## What is GPT-6.3 Astra?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **102** |
-| Last updated | 2026-12-29 00:28 UTC |
+| Prompts in this repo | **103** |
+| Last updated | 2026-12-29 02:06 UTC |
 
 ## Featured
 
@@ -2517,6 +2517,30 @@ _The author did not publish the full prompt. See the source post._
 **Author:** [@danizeres](https://x.com/danizeres) | **Source:** [Source](https://x.com/danizeres/status/2137221516433711494)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102)**
+
+---
+
+### No. 103: Photorealistic pond with a dragonfly in three.js
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4"><img src="assets/posters/astra-103.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)
+
+#### Prompt
+```text
+Spawn 20 Astra 6.3 agents all on fast
+
+You have 40mins to generate, in three js, the most photorealistic scene you possibly can. Think about all the little details, the lighting, everything, the water, nature, insects, reflections everything. Study real videos. It needs to look so real that someone say “what the f*** that’s not a video?” Go.
+```
+
+**Why it works:** A close-to-photo pond with lily pads, water reflections and a dragonfly, asked for with one short prompt and 20 parallel agents.
+
+**Author:** [@RezAIT00](https://x.com/RezAIT00) | **Source:** [Source](https://x.com/RezAIT00/status/2137700734246461837)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)**
 
 ---
 

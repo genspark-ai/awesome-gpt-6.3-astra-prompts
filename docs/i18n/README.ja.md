@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-102-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-103-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 102+ 件 |
+| プロンプト数 | 上位 120 件 | 全 103+ 件 |
 
 ## GPT-6.3 Astra とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **102** |
-| 最終更新 | 2026-12-29 00:28 UTC |
+| このリポジトリのプロンプト数 | **103** |
+| 最終更新 | 2026-12-29 02:06 UTC |
 
 ## 注目
 
@@ -2517,6 +2517,30 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 **作者:** [@danizeres](https://x.com/danizeres) | **元投稿:** [元投稿](https://x.com/danizeres/status/2137221516433711494)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102)**
+
+---
+
+### No. 103: Photorealistic pond with a dragonfly in three.js
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4"><img src="../../assets/posters/astra-103.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)
+
+#### プロンプト
+```text
+Spawn 20 Astra 6.3 agents all on fast
+
+You have 40mins to generate, in three js, the most photorealistic scene you possibly can. Think about all the little details, the lighting, everything, the water, nature, insects, reflections everything. Study real videos. It needs to look so real that someone say “what the f*** that’s not a video?” Go.
+```
+
+**ここがいい:** A close-to-photo pond with lily pads, water reflections and a dragonfly, asked for with one short prompt and 20 parallel agents.
+
+**作者:** [@RezAIT00](https://x.com/RezAIT00) | **元投稿:** [元投稿](https://x.com/RezAIT00/status/2137700734246461837)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)**
 
 ---
 

@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-102-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-103-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 둘러보기 | 목록 | 필터가 있는 갤러리 |
 | 프롬프트 실행 | 복사해서 붙여넣기 | 클릭 한 번, 자동 입력 |
 | 수정·리믹스 | - | 한 줄만 바꿔 다시 생성 |
-| 전체 프롬프트 | 상위 120개 | 전체 102+개 |
+| 전체 프롬프트 | 상위 120개 | 전체 103+개 |
 
 ## GPT-6.3 Astra란?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **102** |
-| 마지막 업데이트 | 2026-12-29 00:28 UTC |
+| 이 저장소의 프롬프트 수 | **103** |
+| 마지막 업데이트 | 2026-12-29 02:06 UTC |
 
 ## 추천
 
@@ -2517,6 +2517,30 @@ _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시
 **작성자:** [@danizeres](https://x.com/danizeres) | **원본 게시물:** [원본 게시물](https://x.com/danizeres/status/2137221516433711494)
 
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-102&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-102)**
+
+---
+
+### No. 103: Photorealistic pond with a dragonfly in three.js
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4"><img src="../../assets/posters/astra-103.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-103.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)
+
+#### 프롬프트
+```text
+Spawn 20 Astra 6.3 agents all on fast
+
+You have 40mins to generate, in three js, the most photorealistic scene you possibly can. Think about all the little details, the lighting, everything, the water, nature, insects, reflections everything. Study real videos. It needs to look so real that someone say “what the f*** that’s not a video?” Go.
+```
+
+**좋은 점:** A close-to-photo pond with lily pads, water reflections and a dragonfly, asked for with one short prompt and 20 parallel agents.
+
+**작성자:** [@RezAIT00](https://x.com/RezAIT00) | **원본 게시물:** [원본 게시물](https://x.com/RezAIT00/status/2137700734246461837)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-103&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-103)**
 
 ---
 
