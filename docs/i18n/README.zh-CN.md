@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-107-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-112-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 107+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 112+ 条 |
 
 ## GPT-6.3 Astra 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **107** |
-| 最近更新 | 2026-12-30 00:24 UTC |
+| 本仓库提示词数 | **112** |
+| 最近更新 | 2026-12-30 03:53 UTC |
 
 ## 精选
 
@@ -2631,6 +2631,206 @@ Export in the respective aspect ratio, 1080×2160, 60fps, high-quality MP4.
 **作者:** [@pradeepXkapoor](https://x.com/pradeepXkapoor) | **原帖:** [原帖](https://x.com/pradeepXkapoor/status/2136707515169784315)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-107&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-107)**
+
+---
+
+### No. 108: A canoe in a thunderstorm: a cinematic Three.js scene from one short prompt
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-108.mp4"><img src="../../assets/posters/astra-108.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-108.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-108&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-108)
+
+#### 提示词
+```text
+In threeJS, make a quick game demo scene: (I trust your taste), an extremely realistic thunderstorm with lightning, and ambient sound effects of a canoe boat in the middle of a storm. He falls out into the water. I don't want it to be playable.
+```
+
+**好在哪:** Three sentences were enough for heavy waves, lightning, a lantern-lit canoe and the fall into the water, all in real-time 3D.
+
+**作者:** [@ramijayd](https://x.com/ramijayd) | **原帖:** [原帖](https://x.com/ramijayd/status/2129750101849673916)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-108&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-108)**
+
+---
+
+### No. 109: Titanic: What If, an interactive cutaway of the sinking
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-109.mp4"><img src="../../assets/posters/astra-109.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-109.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-109&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-109) · [打开在线演示](https://gptaiacademy.com/experiments/titanic-what-if/)
+
+#### 提示词
+<details><summary>Build TITANIC: WHAT IF, the most beautiful, photorealistic, interactive 3D Titanic you can get running in a browser.
+
+The whole ship floats in front of me at night, cut open from bow to stern so I can see every deck glowing inside. Then she hits the iceberg, and the water goes wh ...</summary>
+
+```text
+Build TITANIC: WHAT IF, the most beautiful, photorealistic, interactive 3D Titanic you can get running in a browser.
+
+The whole ship floats in front of me at night, cut open from bow to stern so I can see every deck glowing inside. Then she hits the iceberg, and the water goes where physics sends it. I can change the damage and find out whether she survives. Every decision should serve that moment.
+
+This is for a video on X that makes people stop scrolling, then want to play with it themselves. My best 3D posts are cutaway scenes you can orbit and zoom into. The subway and airport cutaways in my experiments_and_benchmarks repo show the quality I'm used to. Go well past them.
+
+Three.js, WebGL, WebGPU, WebAssembly and Blender are examples, not requirements. Choose what gives the best result.
+
+THE EXPERIENCE
+
+The opening
+- April 14, 1912, just before 11:40 PM. Black, still water, a sky full of stars, and the ship moving with every window lit.
+- The camera glides along the hull as it opens into a cutaway: boiler rooms, engines, cargo, third-class cabins, the Grand Staircase, dining rooms, the bridge.
+- I can orbit 360 degrees and zoom without a cut from the whole ship down to a teacup on a table.
+- Every room should reward zooming in, with small details that feel lived in.
+- The first frame is the video thumbnail, so it has to look great as a still.
+
+The collision
+- The iceberg comes out of the dark and scrapes along the side. Inside, water breaks into the forward compartments.
+- The 2 hours and 40 minutes play in about 90 seconds. I can pause, rewind and drag the timeline.
+- Water rises, spills over the tops of the bulkheads and pulls the bow down. Loose furniture slides. Lights go out as the power fails.
+
+What if
+- I click compartments to choose which ones the iceberg opens, then run it again.
+- Show a clear result: SHE SURVIVES or SHE SINKS, with the time it took.
+- It should be so easy to play with that people want to try one more.
+
+THE SIMULATION
+The flooding is real, not a prepared animation. Each compartment fills on its own, and the weight of the water decides how the ship tilts, settles and sinks. With the real damage, she should sink in roughly the time she did. Historians say she could have stayed afloat with only the first four compartments flooded, so check that too. If a result looks wrong, find the cause. Don't force the answer.
+
+HOW THINGS SHOULD MOVE
+- The ship is enormous. She moves slowly and never bobs like a toy.
+- Water has weight. It pours, pools at the low end and finds the next opening.
+- Objects slide only when the floor is steep enough, and they stop against something.
+- The camera moves like a slow film crane.
+
+SOUND
+Make all of it with Codex's built-in sound generation: engines, sea, ice on steel, rushing water, groaning metal, then silence. What I hear should depend on where the camera is.
+
+RESPECT
+About 1,500 people died. Show people only in the calm opening. After the collision, show the ship, the water and the lifeboats, with no people in distress, jokes or scores. End the historical version in silence with a short line remembering them.
+
+LIMITS
+- Use only GPT-6.3 Astra, including for subagents.
+- Base the ship on real deck plans and photos. Don't copy anything from the movies.
+- Use only assets whose licenses allow a public, monetized video and an open repo. Credit them.
+- No API keys, tokens or private information in the code, prompts or repo.
+
+IT'S DONE WHEN YOU HAVE CHECKED THAT
+- You watched and listened to a full recording in real Chrome, then checked the motion between frames in the opening, the collision and the final minutes. No clipping, floating objects, water passing through walls or sudden jumps.
+- You zoomed into at least 12 different rooms, and each one looks like a real place.
+- The real damage, the first four compartments, no damage and every compartment open all give believable results.
+- Someone who knows nothing about ships can use the what-if view without instructions.
+- It holds 60 FPS on my Apple Silicon Mac and has lighter settings for weaker laptops and phones.
+- The hosted build needs no login or install and loads in under 10 seconds on normal home internet. Extra detail can load as I zoom in.
+After each check, fix the weakest part and check again. The opening cutaway and the flooding matter most.
+
+WORKING WITH ME
+- Start with a short plan, then get a rough version running and send me the local link. Keep going while I try it.
+- Another project may be running on this Mac. Use your own port and folder, and don't touch its files or processes.
+- Update me when you have something new to see, find a problem or change direction.
+- If one approach doesn't work, try another. If one part is blocked, finish the rest and tell me what's missing. Ask me before replacing something I asked for with something different.
+- If my feedback would make it worse, tell me why.
+- Ask me before publishing it.
+
+WHAT TO GIVE ME
+Work on a new branch in a separate git worktree, in a new folder: titanic-gpt-6.3-astra-persistent. Open a PR with:
+1. The project, one offline HTML file, and a build ready to host on my site.
+2. A 16:9 video with sound, under 90 seconds: the lit ship opening up, a zoom from the whole ship to a small object, the flooding, and one what-if where she survives.
+3. A README for people who just saw the video: a preview image, how to use it, how the flooding works, what is simplified, sources and credits.
+4. PROMPTS.md with this prompt and every later prompt from me, word for word.
+Then tell me what you tested and what still isn't right.
+```
+
+</details>
+
+**好在哪:** The full brief is public: a cutaway ship you can orbit, with each compartment flooding on its own so you can test which damage she survives.
+
+**作者:** [@diegocabezas01](https://x.com/diegocabezas01) | **原帖:** [原帖](https://x.com/diegocabezas01/status/2137171136198910327)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-109&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-109)**
+
+---
+
+### No. 110: Little Acre: mow the lawn on your own tiny planet
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-110.mp4"><img src="../../assets/posters/astra-110.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-110.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-110&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-110) · [打开在线演示](https://little-acre-orbit.dimillian.chatgpt.site)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Astra watched a rendered clip by @devteamdrew and rebuilt it in one shot as a scene you can drive around in the browser.
+
+**作者:** [@Dimillian](https://x.com/Dimillian) | **原帖:** [原帖](https://x.com/Dimillian/status/2137883236172800044)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-110&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-110)**
+
+---
+
+### No. 111: Old Glory: a US flag with real cloth physics in one HTML file
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-111.mp4"><img src="../../assets/posters/astra-111.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-111.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-111&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-111) · [打开在线演示](https://gptaiacademy.com/experiments/old-glory/)
+
+#### 提示词
+<details><summary>Create a single, self-contained HTML file (no external dependencies, no CDN imports — all CSS and JavaScript inline) that renders a photorealistic simulation of the United States flag waving in the wind. Rendering & Physics Requirements:
+Cloth simulation: Implement a real cloth p ...</summary>
+
+```text
+Create a single, self-contained HTML file (no external dependencies, no CDN imports — all CSS and JavaScript inline) that renders a photorealistic simulation of the United States flag waving in the wind. Rendering & Physics Requirements:
+Cloth simulation: Implement a real cloth physics simulation using a mass-spring particle system (Verlet integration preferred). The flag should be a grid of particles connected by structural, shear, and bend constraints so the fabric ripples, folds, and flutters naturally — not a simple sine-wave shader fake.
+
+Wind model: Apply a wind force with turbulence — use layered noise (e.g., Perlin-like or summed sinusoids with varying frequency/phase) so gusts feel organic and non-repeating. Include a subtle gravity component so the flag droops slightly when wind momentarily weakens.
+Anchoring: Pin the left edge of the flag to a flagpole. Render the pole with a finial (gold ball) at the top. The pinned edge stays fixed; the free edge should exhibit the characteristic whip/flap motion at the flag's trailing edge.
+Flag accuracy: Render the U.S. flag with correct proportions (1.9:1 ratio), 13 alternating red and white stripes, the blue canton spanning 7 stripes, and all 50 stars in the correct 9-row offset pattern (rows of 6 and 5). Use official colors: Old Glory Red #B31942, Old Glory Blue #0A3161, white #FFFFFF. The flag texture must deform with the cloth — stripes and stars should bend and stretch with the fabric.
+Lighting/shading: Add per-face or per-vertex shading based on surface normals so folds show realistic highlights and shadows, giving the cloth visible depth as it moves. Technical Requirements:
+Render with Canvas 2D or WebGL (your choice — pick whichever gives the best balance of realism and performance in one file).
+Target 60 FPS; keep the particle grid dense enough for smooth cloth (e.g., ~40×25 or higher if performance allows).
+
+Responsive: the scene should scale to fill the browser window and handle resize events.
+Add a subtle background (soft sky gradient) so the flag stands out.
+Optional but appreciated: a wind-strength slider and mouse interaction (dragging near the flag adds a force). Output: One complete .html file, ready to open in a browser. Clean, commented code.
+```
+
+</details>
+
+**好在哪:** A precise brief for cloth, wind and flag proportions gives folds that move naturally, with a wind slider to try.
+
+**作者:** [@diegocabezas01](https://x.com/diegocabezas01) | **原帖:** [原帖](https://x.com/diegocabezas01/status/2137897674846200172)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-111&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-111)**
+
+---
+
+### No. 112: Summer Reach: three quiet 3D scenes with sound
+
+![3d-scene](https://img.shields.io/badge/-3d--scene-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-112.mp4"><img src="../../assets/posters/astra-112.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-112.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-112&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-112) · [打开在线演示](https://summer-reach.gardenbook512.chatgpt.site)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A car in the grass, a butterfly and a daisy hill, built in Three.js without any 3D assets and open to try in the browser.
+
+**作者:** [@Bhavani_00007](https://x.com/Bhavani_00007) | **原帖:** [原帖](https://x.com/Bhavani_00007/status/2137964352221397163)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-112&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-112)**
 
 ---
 
