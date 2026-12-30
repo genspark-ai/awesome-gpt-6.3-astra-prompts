@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-112-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-113-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 112+ |
+| All prompts | Top 120 | All 113+ |
 
 ## What is GPT-6.3 Astra?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **112** |
-| Last updated | 2026-12-30 03:53 UTC |
+| Prompts in this repo | **113** |
+| Last updated | 2026-12-30 04:03 UTC |
 
 ## Featured
 
@@ -2831,6 +2831,83 @@ _The author did not publish the full prompt. See the source post._
 **Author:** [@Bhavani_00007](https://x.com/Bhavani_00007) | **Source:** [Source](https://x.com/Bhavani_00007/status/2137964352221397163)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-112&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-112)**
+
+---
+
+### No. 113: Jade Passage: a skiff ride through a limestone gorge, rendered from code
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-113.mp4"><img src="assets/posters/astra-113.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-113.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-113&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-113)
+
+#### Prompt
+<details><summary>1. The idea
+
+Create Jade Passage, a photoreal trip through a limestone gorge.
+
+Start close enough to count the planks in the hull, then pull back until the cliffs can be measured in boat lengths.
+
+Take the opening angle from the first reference image and the gaps between the peak ...</summary>
+
+```text
+1. The idea
+
+Create Jade Passage, a photoreal trip through a limestone gorge.
+
+Start close enough to count the planks in the hull, then pull back until the cliffs can be measured in boat lengths.
+
+Take the opening angle from the first reference image and the gaps between the peaks from the second.
+
+2. Camera path
+
+16:9, 24 fps, 26 mm lens.
+
+0:00 -> A wooden skiff leaves the shade and enters a ribbon of turquoise water.
+0:04 -> The camera glides beside the rower and frames the waterfall over the passenger's shoulder.
+0:06 -> It drops to 70 cm above the river as fish flash silver under the ripples.
+0:10 -> The boat pulls ahead, and two white egrets take off half a second apart.
+0:12 -> The camera follows the second bird up as its wing sweeps past the lens.
+0:17 -> The boat stays low in the frame, and a lone pine appears on a limestone tower.
+
+3. Light and detail
+
+> The rower wears indigo and the passenger wears vermilion, with fabric bunching at the elbow on each pull.
+> The planks show wet seams, the rope is frayed, and the wood is worn smooth by years of rowing.
+> Each of the six other boats gets its own cargo and rhythm, with swifts crossing the gap above.
+> Wind-bent pines grow from cracks in the rock, and single trees stay visible on the far ridges.
+> Sun turns the right wall pale gold, and the left bank stays cool with blue haze between the peaks.
+
+4. Sound
+
+The waterfall is heard before it is seen, and it breaks over two ledges as the boat rounds the bend.
+
+Every splash lands on the frame where the oar meets the water, soft enough to hear the seat creak.
+
+Wingbeats cross the stereo field as the camera rises, with no music and no dialogue.
+
+5. Production
+
+Three.js -> Camera and choreography
+C++ -> Limestone, waves and wakes
+Blender -> Modeling and lighting
+Python -> Stereo sound synthesis
+Cycles -> NVIDIA L40S via Higgsfield
+
+Agents work in parallel on the landscape, the boats, the people and the wildlife.
+
+Review the shot in motion at full resolution, check the nearest leaves, the farthest crews and the frame where the blade touches the river, then refine and replay.
+```
+
+</details>
+
+**Why it works:** A timed camera path with light, sound and production notes keeps one 20-second river shot coherent, from the hull planks up to the cliffs.
+
+**Author:** [@sorenxet](https://x.com/sorenxet) | **Source:** [Source](https://x.com/sorenxet/status/2134398361897721968)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-113&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-113)**
 
 ---
 
