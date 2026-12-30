@@ -1633,5 +1633,20 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2137964042132267008/vid/avc1/1920x1440/Ot56yViciwijLBi5.mp4?tag=29",
   "local_poster": "assets/posters/astra-112.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137964042132267008/img/XroqjNofdweHelNf.jpg"
+ },
+ {
+  "id": "astra-113",
+  "title": "Jade Passage: a skiff ride through a limestone gorge, rendered from code",
+  "category": "code-video",
+  "prompt": "1. The idea\n\nCreate Jade Passage, a photoreal trip through a limestone gorge.\n\nStart close enough to count the planks in the hull, then pull back until the cliffs can be measured in boat lengths.\n\nTake the opening angle from the first reference image and the gaps between the peaks from the second.\n\n2. Camera path\n\n16:9, 24 fps, 26 mm lens.\n\n0:00 -> A wooden skiff leaves the shade and enters a ribbon of turquoise water.\n0:04 -> The camera glides beside the rower and frames the waterfall over the passenger's shoulder.\n0:06 -> It drops to 70 cm above the river as fish flash silver under the ripples.\n0:10 -> The boat pulls ahead, and two white egrets take off half a second apart.\n0:12 -> The camera follows the second bird up as its wing sweeps past the lens.\n0:17 -> The boat stays low in the frame, and a lone pine appears on a limestone tower.\n\n3. Light and detail\n\n> The rower wears indigo and the passenger wears vermilion, with fabric bunching at the elbow on each pull.\n> The planks show wet seams, the rope is frayed, and the wood is worn smooth by years of rowing.\n> Each of the six other boats gets its own cargo and rhythm, with swifts crossing the gap above.\n> Wind-bent pines grow from cracks in the rock, and single trees stay visible on the far ridges.\n> Sun turns the right wall pale gold, and the left bank stays cool with blue haze between the peaks.\n\n4. Sound\n\nThe waterfall is heard before it is seen, and it breaks over two ledges as the boat rounds the bend.\n\nEvery splash lands on the frame where the oar meets the water, soft enough to hear the seat creak.\n\nWingbeats cross the stereo field as the camera rises, with no music and no dialogue.\n\n5. Production\n\nThree.js -> Camera and choreography\nC++ -> Limestone, waves and wakes\nBlender -> Modeling and lighting\nPython -> Stereo sound synthesis\nCycles -> NVIDIA L40S via Higgsfield\n\nAgents work in parallel on the landscape, the boats, the people and the wildlife.\n\nReview the shot in motion at full resolution, check the nearest leaves, the farthest crews and the frame where the blade touches the river, then refine and replay.",
+  "author": "@sorenxet",
+  "source_url": "https://x.com/sorenxet/status/2134398361897721968",
+  "why": "A timed camera path with light, sound and production notes keeps one 20-second river shot coherent, from the hull planks up to the cliffs.",
+  "featured": false,
+  "demo_url": null,
+  "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-113.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2134393443564634112/vid/avc1/3840x2160/lcTHS24_HK_hIhU-.mp4?tag=29",
+  "local_poster": "assets/posters/astra-113.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134393443564634112/img/nz2unFxa77XMrCQM.jpg"
  }
 ]
