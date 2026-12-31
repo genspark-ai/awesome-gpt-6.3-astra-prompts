@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-113-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-116-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 113+ |
+| All prompts | Top 120 | All 116+ |
 
 ## What is GPT-6.3 Astra?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **113** |
-| Last updated | 2026-12-31 00:24 UTC |
+| Prompts in this repo | **116** |
+| Last updated | 2026-12-31 02:19 UTC |
 
 ## Featured
 
@@ -2908,6 +2908,111 @@ Review the shot in motion at full resolution, check the nearest leaves, the fart
 **Author:** [@sorenxet](https://x.com/sorenxet) | **Source:** [Source](https://x.com/sorenxet/status/2134398361897721968)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-113&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-113)**
+
+---
+
+### No. 114: Surface Tension: a midnight rooftop pool and a hovering helicopter
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-114.mp4"><img src="assets/posters/astra-114.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-114.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-114&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-114)
+
+#### Prompt
+```text
+Can you render a 20-second film from just underwater in a rooftop swimming pool at midnight? Red neon shimmers on the surface. A searchlight sweeps across the tiles and stops on me. I come up for air, eye to eye with a helicopter hovering just beyond the edge of the pool.
+
+Build your own GPU renderer in C++ or Rust. Spend six hours making it photorealistic, with cinematic low-key lighting. Give me the finished film as an MP4 with sound.
+```
+
+**Why it works:** Two short paragraphs set the shot, the renderer to build and a six-hour budget; Astra wrote its own C++/Metal renderer and worked out the sound.
+
+**Author:** [@haydenbleasel](https://x.com/haydenbleasel) | **Source:** [Source](https://x.com/haydenbleasel/status/2137972209734050117)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-114&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-114)**
+
+---
+
+### No. 115: Glassworks: blow, pinch and color molten glass in the browser
+
+![interactive-sim](https://img.shields.io/badge/-interactive--sim-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-115.mp4"><img src="assets/posters/astra-115.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-115.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-115&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-115) · [Open the live demo](https://glassworks-studio.vercel.app/)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** You shape one glowing mesh by hand, watch it cool into a finished vessel and can export it as a 3D model.
+
+**Author:** [@Buildwahab](https://x.com/Buildwahab) | **Source:** [Source](https://x.com/Buildwahab/status/2138309007366672665)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-115&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-115)**
+
+---
+
+### No. 116: The City That Blinks: a 60-second Blender film that ends on a giant eye
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-116.mp4"><img src="assets/posters/astra-116.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-116.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-116&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-116) · [Open the live demo](https://rezait00.github.io/agent-demos/prompts/the-city-that-blinks/generations/gpt-6.3-astra-codex-team/)
+
+#### Prompt
+<details><summary>Direct and deliver a 60-second original Blender film in `{{FOLDER}}`. An orange twin-fan rescue aircraft calls for help. A city answers. In the final shot, we understand that the entire city is an eye. The audience should recognize the reply with the sound off and discover the ey ...</summary>
+
+```text
+Direct and deliver a 60-second original Blender film in `{{FOLDER}}`. An orange twin-fan rescue aircraft calls for help. A city answers. In the final shot, we understand that the entire city is an eye. The audience should recognize the reply with the sound off and discover the eye only when the camera pulls back.
+
+## Build the ending first
+
+Animate the last fifteen seconds as a single continuous move. Start between towers at the speed of the K-27. Rise until the avenue becomes a radial line, the bearing becomes an iris and the black shaft becomes a pupil. Give the city time to focus on the viewer. Close the mechanical lids, let their weight settle, then return to the street. Establish the camera clearances and lens before assigning buildings. Reuse this geography in every earlier close-up.
+
+## Cut backwards from that reveal
+
+| Seconds | What the viewer sees and hears |
+| --- | --- |
+| 0–3.2 | Fill the first frame with wet orange metal and a spinning intake. The K-27 sends one short flash and one long flash. Keep both pulses readable against the passing city. |
+| 3.2–6.8 | Cut to a road at tyre height. Lamps answer with exactly the same rhythm in the distance. Carry the wet hiss across the cut. |
+| 6.8–12.8 | Thread through commuter traffic. Cut close to ignition. Let the pitch rise before the thrust arrives. |
+| 12.8–19.2 | Show the gate narrowing in the flight path before cutting close. Bank through the gap. Hold motor strain and air pressure under the slam. |
+| 19.2–28.77 | A blackout travels across occupied floors. Follow its leading edge into the bearing and down the service shaft. Leave a few emergency lights alive for scale. |
+| 28.77–37.6 | Escape the shaft and skim the roofs. Let a human-scale ladder or gantry cross the foreground before the mechanism moves. |
+| 37.6–45 | The linkage grips. Three clicks, a returning pulse, then a plunge. Match screen direction, speed and exposure into the avenue. |
+| 45–60 | Play the uninterrupted reveal. Let the score breathe through 54 seconds. Land the blink with a heavy impact around 57 seconds and leave room for the metal to decay. |
+
+Use the 18-shot camera list for frame boundaries. Preserve the motif across practical lights, reflections and sound. Avoid explanatory titles.
+
+## Make every close-up survive a freeze frame
+
+**Aircraft.** Treat K-27 as a working rescue machine. Define the cockpit opening, wing roots and intake depth before adding fasteners. Build the fan stages behind a rolled lip, with a hub, supports, ducts and heat-discolored exhaust. Give the canopy thickness, a gasket, a real seat and instruments visible through angled reflections. Scuff paint where a boot or service tool could reach. Keep the orange silhouette legible at phone size.
+
+**Architecture.** Distribute 20,000 towers around the bearing. Reserve true room depth for the near flight path. Set glazing behind slab edges, alternate office bays and mechanical floors, hang blinds at different heights and let partitions interrupt ceiling lights. Group occupied rooms by tenant. Break the roofline with setbacks, lift overruns, cooling plant and parapets. Check the broadside opening, the threshold and frame 626 for flat walls. A passing mullion should visibly slide across the room behind it.
+
+**Photography.** Use wet charcoal, silver, sodium light and rescue orange. Make grazing reflections describe curvature. Keep the rain streaks, spray, fan blur and focus distance consistent with camera speed. Separate districts with atmosphere while retaining blacks inside the machinery. Inspect the signal on a small screen after compression.
+
+## Run the production
+
+Use one integration lead and up to nine specialists for cockpit, powerplants, airframe, finish, streets, districts, traffic, civil works and iris machinery. Give each specialist a named module and exclusive ownership of its geometry. Lock coordinates, frame rate, attachment points and clearance envelopes before parallel work. Parent new parts in moving local space. Seed instancing, bake motion and test adjacent frames for clipping, texture drift and flicker.
+
+Review a silent cut before sound. Ask a fresh viewer who called, who answered and what blinked. If they miss the reply, adjust the practical lights and edit first. Add restrained narration, an original score and distinct recorded layers for the engines, wet traffic, gate and iris. Check the gate around 16 seconds and the score transition around 54 seconds on headphones and a phone speaker.
+
+Render 1,800 unique Cycles frames at 30 fps in 4:5. Save numbered 16-bit PNGs at 1360 × 1700 or above. Deliver a native master, a 1080 × 1350 BT.709 H.264 copy with 48 kHz stereo AAC, captions, a contact sheet and a shot list. Verify frame count, duration, audio continuity and the very first frame after encoding.
+```
+
+</details>
+
+**Why it works:** The author published the reusable director brief, refined over four passes: build the final reveal first, then cut backwards from it.
+
+**Author:** [@RezAIT00](https://x.com/RezAIT00) | **Source:** [Source](https://x.com/RezAIT00/status/2138316088404320436)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-116&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-116)**
 
 ---
 
