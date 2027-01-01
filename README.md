@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-116-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-118-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 116+ |
+| All prompts | Top 120 | All 118+ |
 
 ## What is GPT-6.3 Astra?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **116** |
-| Last updated | 2027-01-01 00:26 UTC |
+| Prompts in this repo | **118** |
+| Last updated | 2027-01-01 02:12 UTC |
 
 ## Featured
 
@@ -3013,6 +3013,46 @@ Render 1,800 unique Cycles frames at 30 fps in 4:5. Save numbered 16-bit PNGs at
 **Author:** [@RezAIT00](https://x.com/RezAIT00) | **Source:** [Source](https://x.com/RezAIT00/status/2138316088404320436)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-116&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-116)**
+
+---
+
+### No. 117: Crosswind: land a stricken bush plane in a storm
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-117.mp4"><img src="assets/posters/astra-117.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-117.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-117&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-117) · [Open the live demo](https://crosswind-kestrel.vercel.app/)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** A full browser flight game: the engine quits mid-air and you fight wind and rain to reach another runway, with a cockpit view and a scored landing.
+
+**Author:** [@Buildwahab](https://x.com/Buildwahab) | **Source:** [Source](https://x.com/Buildwahab/status/2137498034741420092)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-117&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-117)**
+
+---
+
+### No. 118: Night Apex: a midnight mountain time trial on wet roads
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-118.mp4"><img src="assets/posters/astra-118.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-118.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118) · [Open the live demo](https://night-apex-racing.vercel.app/)
+
+#### Prompt
+_The author did not publish the full prompt. See the source post._
+
+**Why it works:** Wet hairpins, a cockpit camera and a ghost of your fastest lap, all in the browser, with the source code published by the author.
+
+**Author:** [@Buildwahab](https://x.com/Buildwahab) | **Source:** [Source](https://x.com/Buildwahab/status/2136805287915090359)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118)**
 
 ---
 

@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-116-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-118-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 116+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 118+ 条 |
 
 ## GPT-6.3 Astra 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **116** |
-| 最近更新 | 2027-01-01 00:26 UTC |
+| 本仓库提示词数 | **118** |
+| 最近更新 | 2027-01-01 02:12 UTC |
 
 ## 精选
 
@@ -3013,6 +3013,46 @@ Render 1,800 unique Cycles frames at 30 fps in 4:5. Save numbered 16-bit PNGs at
 **作者:** [@RezAIT00](https://x.com/RezAIT00) | **原帖:** [原帖](https://x.com/RezAIT00/status/2138316088404320436)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-116&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-116)**
+
+---
+
+### No. 117: Crosswind: land a stricken bush plane in a storm
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-117.mp4"><img src="../../assets/posters/astra-117.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-117.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-117&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-117) · [打开在线演示](https://crosswind-kestrel.vercel.app/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** A full browser flight game: the engine quits mid-air and you fight wind and rain to reach another runway, with a cockpit view and a scored landing.
+
+**作者:** [@Buildwahab](https://x.com/Buildwahab) | **原帖:** [原帖](https://x.com/Buildwahab/status/2137498034741420092)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-117&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-117)**
+
+---
+
+### No. 118: Night Apex: a midnight mountain time trial on wet roads
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-118.mp4"><img src="../../assets/posters/astra-118.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-118.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118) · [打开在线演示](https://night-apex-racing.vercel.app/)
+
+#### 提示词
+_作者没有公开完整提示词，请看原帖。_
+
+**好在哪:** Wet hairpins, a cockpit camera and a ghost of your fastest lap, all in the browser, with the source code published by the author.
+
+**作者:** [@Buildwahab](https://x.com/Buildwahab) | **原帖:** [原帖](https://x.com/Buildwahab/status/2136805287915090359)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118)**
 
 ---
 

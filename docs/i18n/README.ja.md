@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-116-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-118-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 116+ 件 |
+| プロンプト数 | 上位 120 件 | 全 118+ 件 |
 
 ## GPT-6.3 Astra とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **116** |
-| 最終更新 | 2027-01-01 00:26 UTC |
+| このリポジトリのプロンプト数 | **118** |
+| 最終更新 | 2027-01-01 02:12 UTC |
 
 ## 注目
 
@@ -3013,6 +3013,46 @@ Render 1,800 unique Cycles frames at 30 fps in 4:5. Save numbered 16-bit PNGs at
 **作者:** [@RezAIT00](https://x.com/RezAIT00) | **元投稿:** [元投稿](https://x.com/RezAIT00/status/2138316088404320436)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-116&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-116)**
+
+---
+
+### No. 117: Crosswind: land a stricken bush plane in a storm
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-117.mp4"><img src="../../assets/posters/astra-117.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-117.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-117&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-117) · [デモを開く](https://crosswind-kestrel.vercel.app/)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** A full browser flight game: the engine quits mid-air and you fight wind and rain to reach another runway, with a cockpit view and a scored landing.
+
+**作者:** [@Buildwahab](https://x.com/Buildwahab) | **元投稿:** [元投稿](https://x.com/Buildwahab/status/2137498034741420092)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-117&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-117)**
+
+---
+
+### No. 118: Night Apex: a midnight mountain time trial on wet roads
+
+![game](https://img.shields.io/badge/-game-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-118.mp4"><img src="../../assets/posters/astra-118.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-118.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118) · [デモを開く](https://night-apex-racing.vercel.app/)
+
+#### プロンプト
+_作者はプロンプト全文を公開していません。元投稿をご覧ください。_
+
+**ここがいい:** Wet hairpins, a cockpit camera and a ghost of your fastest lap, all in the browser, with the source code published by the author.
+
+**作者:** [@Buildwahab](https://x.com/Buildwahab) | **元投稿:** [元投稿](https://x.com/Buildwahab/status/2136805287915090359)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118)**
 
 ---
 
