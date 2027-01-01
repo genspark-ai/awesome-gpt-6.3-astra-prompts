@@ -1693,5 +1693,35 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2138314618606891008/vid/avc1/1360x1700/l0Cm-nH1pp-aUZ50.mp4?tag=29",
   "local_poster": "assets/posters/astra-116.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138314618606891008/img/G42ka-ud9YRHpJQh.jpg"
+ },
+ {
+  "id": "astra-117",
+  "title": "Crosswind: land a stricken bush plane in a storm",
+  "category": "game",
+  "prompt": null,
+  "author": "@Buildwahab",
+  "source_url": "https://x.com/Buildwahab/status/2137498034741420092",
+  "why": "A full browser flight game: the engine quits mid-air and you fight wind and rain to reach another runway, with a cockpit view and a scored landing.",
+  "featured": false,
+  "demo_url": "https://crosswind-kestrel.vercel.app/",
+  "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-117.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2137497882077073408/vid/avc1/1920x1080/Ex4g-wdzzu7J7SKO.mp4?tag=29",
+  "local_poster": "assets/posters/astra-117.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137497882077073408/img/AYY3hO7NSH12xgZ7.jpg"
+ },
+ {
+  "id": "astra-118",
+  "title": "Night Apex: a midnight mountain time trial on wet roads",
+  "category": "game",
+  "prompt": null,
+  "author": "@Buildwahab",
+  "source_url": "https://x.com/Buildwahab/status/2136805287915090359",
+  "why": "Wet hairpins, a cockpit camera and a ghost of your fastest lap, all in the browser, with the source code published by the author.",
+  "featured": false,
+  "demo_url": "https://night-apex-racing.vercel.app/",
+  "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-118.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2136805160873754624/vid/avc1/1920x1080/L5IQ3um5zBlOC48R.mp4?tag=29",
+  "local_poster": "assets/posters/astra-118.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136805160873754624/img/Q7sHvetlP_jJCLPx.jpg"
  }
 ]
