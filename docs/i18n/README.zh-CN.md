@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-118-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-119-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 118+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 119+ 条 |
 
 ## GPT-6.3 Astra 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **118** |
-| 最近更新 | 2027-01-02 00:22 UTC |
+| 本仓库提示词数 | **119** |
+| 最近更新 | 2027-01-02 02:15 UTC |
 
 ## 精选
 
@@ -3053,6 +3053,30 @@ _作者没有公开完整提示词，请看原帖。_
 **作者:** [@Buildwahab](https://x.com/Buildwahab) | **原帖:** [原帖](https://x.com/Buildwahab/status/2136805287915090359)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118)**
+
+---
+
+### No. 119: After Midnight: a neon dragon in a hundred rain-streaked windows
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-119.mp4"><img src="../../assets/posters/astra-119.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-119.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-119&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-119)
+
+#### 提示词
+```text
+Can you render a 25-second film from my apartment window during a blackout at midnight? It’s pouring. All I can see is a red beacon blinking on the roof opposite. The giant green neon dragon on our building sputters back to life. I see it reflected in a hundred rain-streaked windows across the street.
+
+Build your own GPU renderer in C++ or Rust. Spend six hours making it photorealistic, with cinematic low-key lighting. Give me the finished film as an MP4 with sound.
+```
+
+**好在哪:** A short scene description and a long time budget were enough for a 25-second rendered film with sound.
+
+**作者:** [@haydenbleasel](https://x.com/haydenbleasel) | **原帖:** [原帖](https://x.com/haydenbleasel/status/2139059865167536426)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-119&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-119)**
 
 ---
 

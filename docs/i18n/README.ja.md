@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-118-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-119-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 118+ 件 |
+| プロンプト数 | 上位 120 件 | 全 119+ 件 |
 
 ## GPT-6.3 Astra とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **118** |
-| 最終更新 | 2027-01-02 00:22 UTC |
+| このリポジトリのプロンプト数 | **119** |
+| 最終更新 | 2027-01-02 02:15 UTC |
 
 ## 注目
 
@@ -3053,6 +3053,30 @@ _作者はプロンプト全文を公開していません。元投稿をご覧�
 **作者:** [@Buildwahab](https://x.com/Buildwahab) | **元投稿:** [元投稿](https://x.com/Buildwahab/status/2136805287915090359)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118)**
+
+---
+
+### No. 119: After Midnight: a neon dragon in a hundred rain-streaked windows
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-119.mp4"><img src="../../assets/posters/astra-119.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-119.mp4) · [Genspark で見る](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-119&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-119)
+
+#### プロンプト
+```text
+Can you render a 25-second film from my apartment window during a blackout at midnight? It’s pouring. All I can see is a red beacon blinking on the roof opposite. The giant green neon dragon on our building sputters back to life. I see it reflected in a hundred rain-streaked windows across the street.
+
+Build your own GPU renderer in C++ or Rust. Spend six hours making it photorealistic, with cinematic low-key lighting. Give me the finished film as an MP4 with sound.
+```
+
+**ここがいい:** A short scene description and a long time budget were enough for a 25-second rendered film with sound.
+
+**作者:** [@haydenbleasel](https://x.com/haydenbleasel) | **元投稿:** [元投稿](https://x.com/haydenbleasel/status/2139059865167536426)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-119&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-119)**
 
 ---
 

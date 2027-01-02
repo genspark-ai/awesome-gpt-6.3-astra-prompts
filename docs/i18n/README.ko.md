@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-118-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-119-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-gpt-6.3-astra-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 둘러보기 | 목록 | 필터가 있는 갤러리 |
 | 프롬프트 실행 | 복사해서 붙여넣기 | 클릭 한 번, 자동 입력 |
 | 수정·리믹스 | - | 한 줄만 바꿔 다시 생성 |
-| 전체 프롬프트 | 상위 120개 | 전체 118+개 |
+| 전체 프롬프트 | 상위 120개 | 전체 119+개 |
 
 ## GPT-6.3 Astra란?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **118** |
-| 마지막 업데이트 | 2027-01-02 00:22 UTC |
+| 이 저장소의 프롬프트 수 | **119** |
+| 마지막 업데이트 | 2027-01-02 02:15 UTC |
 
 ## 추천
 
@@ -3053,6 +3053,30 @@ _작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시
 **작성자:** [@Buildwahab](https://x.com/Buildwahab) | **원본 게시물:** [원본 게시물](https://x.com/Buildwahab/status/2136805287915090359)
 
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-118&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-118)**
+
+---
+
+### No. 119: After Midnight: a neon dragon in a hundred rain-streaked windows
+
+![code-video](https://img.shields.io/badge/-code--video-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-119.mp4"><img src="../../assets/posters/astra-119.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-119.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-119&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-119)
+
+#### 프롬프트
+```text
+Can you render a 25-second film from my apartment window during a blackout at midnight? It’s pouring. All I can see is a red beacon blinking on the roof opposite. The giant green neon dragon on our building sputters back to life. I see it reflected in a hundred rain-streaked windows across the street.
+
+Build your own GPU renderer in C++ or Rust. Spend six hours making it photorealistic, with cinematic low-key lighting. Give me the finished film as an MP4 with sound.
+```
+
+**좋은 점:** A short scene description and a long time budget were enough for a 25-second rendered film with sound.
+
+**작성자:** [@haydenbleasel](https://x.com/haydenbleasel) | **원본 게시물:** [원본 게시물](https://x.com/haydenbleasel/status/2139059865167536426)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/gpt-6-3-astra-prompts?id=astra-119&utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6.3-astra-prompts&utm_content=astra-119)**
 
 ---
 
