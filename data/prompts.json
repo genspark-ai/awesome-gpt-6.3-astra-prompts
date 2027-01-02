@@ -1723,5 +1723,20 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2136805160873754624/vid/avc1/1920x1080/L5IQ3um5zBlOC48R.mp4?tag=29",
   "local_poster": "assets/posters/astra-118.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136805160873754624/img/Q7sHvetlP_jJCLPx.jpg"
+ },
+ {
+  "id": "astra-119",
+  "title": "After Midnight: a neon dragon in a hundred rain-streaked windows",
+  "category": "code-video",
+  "prompt": "Can you render a 25-second film from my apartment window during a blackout at midnight? It’s pouring. All I can see is a red beacon blinking on the roof opposite. The giant green neon dragon on our building sputters back to life. I see it reflected in a hundred rain-streaked windows across the street.\n\nBuild your own GPU renderer in C++ or Rust. Spend six hours making it photorealistic, with cinematic low-key lighting. Give me the finished film as an MP4 with sound.",
+  "author": "@haydenbleasel",
+  "source_url": "https://x.com/haydenbleasel/status/2139059865167536426",
+  "why": "A short scene description and a long time budget were enough for a 25-second rendered film with sound.",
+  "featured": false,
+  "demo_url": null,
+  "video_url": "https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts/releases/download/videos/astra-119.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2139059833609523200/vid/avc1/1920x1080/4SX-J0v8ZxBhsIP8.mp4?tag=16",
+  "local_poster": "assets/posters/astra-119.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139059833609523200/img/JMacDv1oyqMiFMAf.jpg"
  }
 ]
